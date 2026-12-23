@@ -1,0 +1,51 @@
+{
+  "split_seed": 42,
+  "initialization_seeds": [
+    42,
+    7,
+    19,
+    73
+  ],
+  "repeat_seed": 42,
+  "source": "./results/phase2-seed-42",
+  "phase3_source": "./results/phase3-seed-42",
+  "feature_map": {
+    "name": "zz_feature_map",
+    "reps": 2,
+    "entanglement": "linear"
+  },
+  "ansatz": {
+    "name": "real_amplitudes",
+    "reps": 3,
+    "entanglement": "linear"
+  },
+  "interpretation": "bit-count parity, even=0 odd=1",
+  "loss": "Qiskit cross_entropy, log2, probability floor 1e-10",
+  "optimizer": {
+    "name": "COBYLA",
+    "maxiter": 150,
+    "rhobeg": 1.0
+  },
+  "simulation": "QMLSampler exact local statevector, no shots",
+  "initialization": "numpy default_rng(seed).uniform(-pi, pi, n_weights)",
+  "timing": "fit and one test predict_proba + argmax; excludes preprocessing, diagnostics and plots",
+  "versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "scipy": "1.18.1"
+  },
+  "gradient_demo": {
+    "dataset": "moons",
+    "training_rows": 8,
+    "seed": 42,
+    "steps": 5,
+    "learning_rate": 0.05
+  }
+}

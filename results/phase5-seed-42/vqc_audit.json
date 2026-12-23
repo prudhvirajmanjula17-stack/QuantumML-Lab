@@ -1,0 +1,104 @@
+{
+  "moons": [
+    {
+      "seed": 42,
+      "max_weight_difference": 0.0,
+      "max_train_probability_difference": 0.0,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.7349163613457094
+    },
+    {
+      "seed": 7,
+      "max_weight_difference": 6.209886102434025,
+      "max_train_probability_difference": 8.070694821071811e-05,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.7349163613004701
+    },
+    {
+      "seed": 19,
+      "max_weight_difference": 5.779607218787556,
+      "max_train_probability_difference": 3.9220540202222764e-05,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.7349163607671786
+    },
+    {
+      "seed": 73,
+      "max_weight_difference": 5.866558674843235,
+      "max_train_probability_difference": 8.126660213747527e-05,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.734916361043949
+    }
+  ],
+  "circles": [
+    {
+      "seed": 42,
+      "max_weight_difference": 0.0,
+      "max_train_probability_difference": 0.0,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.6890808341504057
+    },
+    {
+      "seed": 7,
+      "max_weight_difference": 6.092068003166517,
+      "max_train_probability_difference": 5.056633563071955e-05,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.6890808341728032
+    },
+    {
+      "seed": 19,
+      "max_weight_difference": 5.03805100057388,
+      "max_train_probability_difference": 6.058633516659029e-05,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.6890808356180622
+    },
+    {
+      "seed": 73,
+      "max_weight_difference": 7.546223549407284,
+      "max_train_probability_difference": 5.7295112128485925e-05,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.6890808351037607
+    }
+  ],
+  "wine": [
+    {
+      "seed": 42,
+      "max_weight_difference": 0.0,
+      "max_train_probability_difference": 0.0,
+      "train_prediction_disagreements": 0,
+      "historical_test_prediction_disagreements": 0,
+      "final_loss": 0.8582962514106512
+    },
+    {
+      "seed": 7,
+      "max_weight_difference": 4.470838650384558,
+      "max_train_probability_difference": 0.3417165582177404,
+      "train_prediction_disagreements": 32,
+      "historical_test_prediction_disagreements": 12,
+      "final_loss": 0.8431721882721345
+    },
+    {
+      "seed": 19,
+      "max_weight_difference": 4.323767066710183,
+      "max_train_probability_difference": 0.4472517844860704,
+      "train_prediction_disagreements": 33,
+      "historical_test_prediction_disagreements": 14,
+      "final_loss": 0.8515747884567023
+    },
+    {
+      "seed": 73,
+      "max_weight_difference": 5.780182837759811,
+      "max_train_probability_difference": 0.2790758474748145,
+      "train_prediction_disagreements": 32,
+      "historical_test_prediction_disagreements": 13,
+      "final_loss": 0.8538934677969804
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "pilot_seconds": {
+    "moons": {
+      "linear": 0.0005676660002791323,
+      "rbf": 0.0003524999992805533,
+      "qsvc": 0.01922516699960397,
+      "pqk": 0.01564774999860674,
+      "vqc": 0.056248083999889786
+    },
+    "circles": {
+      "linear": 0.00038987500010989606,
+      "rbf": 0.00033483299921499565,
+      "qsvc": 0.014870375000100466,
+      "pqk": 0.015376084000308765,
+      "vqc": 0.055751750000126776
+    },
+    "wine": {
+      "linear": 0.00037929199970676564,
+      "rbf": 0.00034145800054830033,
+      "qsvc": 0.03478483300023072,
+      "pqk": 0.03948070800106507,
+      "vqc": 0.10819245799939381
+    }
+  },
+  "candidate_counts": {
+    "moons": {
+      "linear": 8,
+      "rbf": 16,
+      "qsvc": 20,
+      "pqk": 30,
+      "vqc": 19
+    },
+    "circles": {
+      "linear": 8,
+      "rbf": 16,
+      "qsvc": 20,
+      "pqk": 30,
+      "vqc": 19
+    },
+    "wine": {
+      "linear": 8,
+      "rbf": 16,
+      "qsvc": 22,
+      "pqk": 32,
+      "vqc": 19
+    }
+  },
+  "estimated_seconds": 106.96589153366222,
+  "note": "Linear extrapolation from baseline cold fits; larger VQC budgets and gradient methods may cost more. One process, fold-scoped caches."
+}

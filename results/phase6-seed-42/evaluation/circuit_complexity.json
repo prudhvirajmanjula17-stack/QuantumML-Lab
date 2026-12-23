@@ -1,0 +1,242 @@
+[
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "original",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 60
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "optimized",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 22
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "original",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 72
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "optimized",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 27
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "original",
+    "depth": 17,
+    "gates": {
+      "ry": 8,
+      "cx": 7,
+      "p": 6,
+      "h": 4
+    },
+    "quantum_weights": 8,
+    "support_vectors": null
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "optimized",
+    "depth": 18,
+    "gates": {
+      "p": 6,
+      "cx": 6,
+      "ry": 6,
+      "rz": 6,
+      "h": 4
+    },
+    "quantum_weights": 12,
+    "support_vectors": null
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "original",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 60
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "optimized",
+    "depth": 4,
+    "gates": {
+      "h": 4,
+      "p": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 24
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "original",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 78
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "optimized",
+    "depth": 10,
+    "gates": {
+      "p": 6,
+      "h": 4,
+      "cx": 4
+    },
+    "quantum_weights": 0,
+    "support_vectors": 20
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "original",
+    "depth": 17,
+    "gates": {
+      "ry": 8,
+      "cx": 7,
+      "p": 6,
+      "h": 4
+    },
+    "quantum_weights": 8,
+    "support_vectors": null
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "optimized",
+    "depth": 17,
+    "gates": {
+      "ry": 8,
+      "cx": 7,
+      "p": 6,
+      "h": 4
+    },
+    "quantum_weights": 8,
+    "support_vectors": null
+  },
+  {
+    "dataset": "wine",
+    "family": "qsvc",
+    "variant": "original",
+    "depth": 19,
+    "gates": {
+      "p": 14,
+      "cx": 12,
+      "h": 8
+    },
+    "quantum_weights": 0,
+    "support_vectors": 93
+  },
+  {
+    "dataset": "wine",
+    "family": "qsvc",
+    "variant": "optimized",
+    "depth": 19,
+    "gates": {
+      "p": 14,
+      "cx": 12,
+      "h": 8
+    },
+    "quantum_weights": 0,
+    "support_vectors": 50
+  },
+  {
+    "dataset": "wine",
+    "family": "pqk",
+    "variant": "original",
+    "depth": 19,
+    "gates": {
+      "p": 14,
+      "cx": 12,
+      "h": 8
+    },
+    "quantum_weights": 0,
+    "support_vectors": 90
+  },
+  {
+    "dataset": "wine",
+    "family": "pqk",
+    "variant": "optimized",
+    "depth": 19,
+    "gates": {
+      "p": 14,
+      "cx": 12,
+      "h": 8
+    },
+    "quantum_weights": 0,
+    "support_vectors": 42
+  },
+  {
+    "dataset": "wine",
+    "family": "vqc",
+    "variant": "original",
+    "depth": 29,
+    "gates": {
+      "cx": 21,
+      "ry": 16,
+      "p": 14,
+      "h": 8
+    },
+    "quantum_weights": 16,
+    "support_vectors": null
+  },
+  {
+    "dataset": "wine",
+    "family": "vqc",
+    "variant": "optimized",
+    "depth": 29,
+    "gates": {
+      "cx": 21,
+      "ry": 16,
+      "p": 14,
+      "h": 8
+    },
+    "quantum_weights": 16,
+    "support_vectors": null
+  }
+]

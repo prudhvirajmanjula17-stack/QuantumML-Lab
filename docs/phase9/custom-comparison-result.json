@@ -1,0 +1,516 @@
+{
+  "kind": "custom_dataset",
+  "request": {
+    "dataset_id": "197679e5033e4a5ba47587810ff6e6cf",
+    "target": "class",
+    "features": [
+      "measurement_a",
+      "measurement_b",
+      "measurement_c"
+    ],
+    "qubits": 2,
+    "test_fraction": 0.25,
+    "seed": 42,
+    "kind": "custom_dataset",
+    "models": [
+      "linear",
+      "rbf",
+      "qsvc",
+      "vqc",
+      "pqk"
+    ],
+    "confirm_quantum": true
+  },
+  "dataset": {
+    "dataset_id": "197679e5033e4a5ba47587810ff6e6cf",
+    "sha256": "7ba174c7099f906c32afebb9965efe8ec4cc428b0db3dce7705b73c87132a7c3",
+    "name": "custom_demo.csv",
+    "target": "class",
+    "features": [
+      "measurement_a",
+      "measurement_b",
+      "measurement_c"
+    ],
+    "classes": [
+      "group A",
+      "group B"
+    ],
+    "dimensions": [
+      40,
+      3
+    ],
+    "train_indices": [
+      5,
+      39,
+      16,
+      15,
+      32,
+      7,
+      10,
+      26,
+      33,
+      11,
+      29,
+      19,
+      0,
+      30,
+      6,
+      18,
+      4,
+      21,
+      8,
+      9,
+      34,
+      25,
+      37,
+      27,
+      38,
+      13,
+      2,
+      31,
+      22,
+      36
+    ],
+    "test_indices": [
+      12,
+      20,
+      23,
+      24,
+      35,
+      28,
+      17,
+      1,
+      3,
+      14
+    ],
+    "class_counts": [
+      20,
+      20
+    ],
+    "train_class_counts": [
+      15,
+      15
+    ],
+    "test_class_counts": [
+      5,
+      5
+    ],
+    "qubits": 2,
+    "preprocessing": {
+      "standard_mean": [
+        0.6732733333333332,
+        0.4668066666666666,
+        0.2491466666666666
+      ],
+      "standard_scale": [
+        1.0433256292367317,
+        1.0603324751961318,
+        0.9290398634193382
+      ],
+      "pca_components": [
+        [
+          0.5060139901116115,
+          0.6588628562419419,
+          0.5566413373762646
+        ],
+        [
+          0.7663357054277101,
+          -0.04725806276804575,
+          -0.6406998221398421
+        ]
+      ],
+      "explained_variance_ratio": [
+        0.516977848148137,
+        0.29095230332045874
+      ],
+      "minmax_min": [
+        -3.001055540982563,
+        -2.462087675717719
+      ],
+      "minmax_max": [
+        2.4470712696213366,
+        1.9898001986409524
+      ],
+      "test_values_clipped": 2,
+      "range": [
+        0,
+        3.141592653589793
+      ]
+    }
+  },
+  "protocol": "Local ideal statevector simulation and seeded stratified holdout",
+  "parameter_origin": "Generic research baselines; VQC budget and depth reduced for local resource limits. No dataset-specific optimization.",
+  "rows": [
+    {
+      "model": "linear",
+      "config": {
+        "C": 1.0,
+        "gamma": 1.0,
+        "scale": "angles"
+      },
+      "metrics": {
+        "accuracy": 0.9,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "balanced_accuracy": 0.9,
+        "train_accuracy": 0.9,
+        "training_seconds": 0.0003959999999096908,
+        "inference_seconds": 5.9500000133994035e-05,
+        "inference_seconds_per_sample": 5.950000013399404e-06
+      },
+      "diagnostics": {
+        "fit_seconds": 0.0003959999999096908
+      },
+      "predictions": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "rbf",
+      "config": {
+        "C": 1.0,
+        "gamma": 1.0,
+        "scale": "angles"
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "balanced_accuracy": 0.8,
+        "train_accuracy": 0.9,
+        "training_seconds": 0.0002919999997175182,
+        "inference_seconds": 4.587500006891787e-05,
+        "inference_seconds_per_sample": 4.587500006891787e-06
+      },
+      "diagnostics": {
+        "fit_seconds": 0.0002919999997175182
+      },
+      "predictions": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "model": "qsvc",
+      "config": {
+        "map": "zz",
+        "feature_reps": 2,
+        "entanglement": "linear",
+        "bandwidth": 1.0,
+        "C": 1.0
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "confusion_matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "balanced_accuracy": 0.8,
+        "train_accuracy": 0.8333333333333334,
+        "training_seconds": 0.013149750000138738,
+        "inference_seconds": 0.0013810000000376021,
+        "inference_seconds_per_sample": 0.00013810000000376023
+      },
+      "diagnostics": {
+        "kta": 0.08939478912258399,
+        "effective_rank": 7.306216204596206,
+        "within_mean": 0.3765332832498099,
+        "between_mean": 0.3357355409345401,
+        "trainable_parameters": 26,
+        "feature_depth": 10,
+        "feature_gates": {
+          "u": 10,
+          "cx": 4
+        },
+        "fit_seconds": 0.013149750000138738
+      },
+      "predictions": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "model": "vqc",
+      "config": {
+        "map": "zz",
+        "feature_reps": 2,
+        "entanglement": "linear",
+        "bandwidth": 1.0,
+        "ansatz": "real",
+        "ansatz_reps": 1,
+        "optimizer": "COBYLA",
+        "budget": 60,
+        "initialization": "uniform",
+        "readout": "parity"
+      },
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "balanced_accuracy": 1.0,
+        "train_accuracy": 0.7,
+        "training_seconds": 0.02823812500037093,
+        "inference_seconds": 0.0019318340000609169,
+        "inference_seconds_per_sample": 0.00019318340000609168
+      },
+      "diagnostics": {
+        "optimizer": {
+          "initial_loss": 1.1141244965795951,
+          "final_loss": 0.7400642915701621,
+          "objective_calls": 60,
+          "gradient_calls": 0,
+          "iterations": null,
+          "success": false,
+          "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+          "gradient_norm": 0.0236950543640805,
+          "parameters": 4,
+          "history": [
+            1.1141244965795951,
+            1.0341855860577414,
+            1.1151559821617147,
+            0.9739706400578082,
+            1.1168833311045205,
+            0.9521803150000175,
+            1.163446036881267,
+            1.004764568578272,
+            1.0232947352121258,
+            1.1008219424756165,
+            0.9417782024948131,
+            0.933980583901797,
+            0.930197549966373,
+            0.9355815540493118,
+            0.9278306879629047,
+            0.9266412649406004,
+            0.9288932376525562,
+            0.9237913373021517,
+            0.9224593265190367,
+            0.9196483059098206,
+            0.9166560403391465,
+            0.912313441148961,
+            0.9029197812701337,
+            0.8820802457011954,
+            0.8169316866466644,
+            1.0180202589182406,
+            0.8469549163511517,
+            0.9014441330948829,
+            0.8235922656813969,
+            0.8026668013469828,
+            0.8033196640248751,
+            0.8000414946751664,
+            0.806013471522286,
+            0.7988400036877638,
+            0.7960290425397045,
+            0.7938268480219489,
+            0.7943304515055872,
+            0.7946443810972735,
+            0.7924481861073488,
+            0.790664686081549,
+            0.7872021188075514,
+            0.7803802509834841,
+            0.7766850715730114,
+            0.7596066050264548,
+            0.7511255268784899,
+            0.7511238098729378,
+            0.7465985121941981,
+            0.7461083106118903,
+            0.7448965463412242,
+            0.7463763526829569,
+            0.7453626424289459,
+            0.7439304583402853,
+            0.7433197815173088,
+            0.7425269246900635,
+            0.7418451582771879,
+            0.7411816149299307,
+            0.7402857680322469,
+            0.7411273624614136,
+            0.7405261629686514,
+            0.7400642915701621
+          ]
+        },
+        "mean_training_confidence": 0.6921496219563973,
+        "probability_jacobian_rank": 4,
+        "probability_jacobian_singular_values": [
+          1.9594867690035256,
+          1.1046515522463682,
+          0.9783720705772782,
+          0.5848299668853596
+        ],
+        "circuit_depth": 3,
+        "gate_counts": {
+          "r": 4,
+          "cx": 1
+        },
+        "trainable_parameters": 4,
+        "feature_depth": 10,
+        "feature_gates": {
+          "u": 10,
+          "cx": 4
+        },
+        "fit_seconds": 0.02823812500037093
+      },
+      "predictions": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "model": "pqk",
+      "config": {
+        "map": "zz",
+        "feature_reps": 2,
+        "entanglement": "linear",
+        "bandwidth": 1.0,
+        "C": 1.0,
+        "gamma": 1.0,
+        "gamma_rule": "dimension",
+        "standardize": false,
+        "observables": "xyz"
+      },
+      "metrics": {
+        "accuracy": 0.8,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "balanced_accuracy": 0.8,
+        "train_accuracy": 0.7333333333333333,
+        "training_seconds": 0.00819241699991835,
+        "inference_seconds": 0.0015845839998291922,
+        "inference_seconds_per_sample": 0.00015845839998291923
+      },
+      "diagnostics": {
+        "kta": 0.030757107001051713,
+        "effective_rank": 3.663799240841541,
+        "within_mean": 0.671193567448059,
+        "between_mean": 0.6506985817362232,
+        "trainable_parameters": 28,
+        "feature_depth": 10,
+        "feature_gates": {
+          "u": 10,
+          "cx": 4
+        },
+        "fit_seconds": 0.00819241699991835
+      },
+      "predictions": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "labels": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "dependency_versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "elapsed_seconds": 0.3921174170000086
+}

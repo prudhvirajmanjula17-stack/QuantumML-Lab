@@ -1,0 +1,362 @@
+[
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "original",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 0.8444444444444444,
+    "historical_holdout_accuracy": 0.9333333333333333,
+    "historical_recorded_accuracy": 0.9333333333333333,
+    "balanced_accuracy": 0.9333333333333333,
+    "precision": 0.8823529411764706,
+    "recall": 1.0,
+    "f1": 0.9375,
+    "confusion_matrix": [
+      [
+        13,
+        2
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "training_seconds": 0.00046791699969617184,
+    "inference_seconds": 6.974999996600673e-05,
+    "inference_seconds_per_sample": 2.3249999988668908e-06
+  },
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "optimized",
+    "config": {
+      "C": 0.1,
+      "gamma": 1.0,
+      "scale": "standard"
+    },
+    "train_accuracy": 0.8444444444444444,
+    "historical_holdout_accuracy": 0.9333333333333333,
+    "historical_recorded_accuracy": 0.9333333333333333,
+    "balanced_accuracy": 0.9333333333333333,
+    "precision": 0.8823529411764706,
+    "recall": 1.0,
+    "f1": 0.9375,
+    "confusion_matrix": [
+      [
+        13,
+        2
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "training_seconds": 0.0005090829999971902,
+    "inference_seconds": 8.749999869905878e-05,
+    "inference_seconds_per_sample": 2.9166666233019593e-06
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "original",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 0.9666666666666667,
+    "historical_holdout_accuracy": 1.0,
+    "historical_recorded_accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "training_seconds": 0.0003161669992550742,
+    "inference_seconds": 6.145900078990962e-05,
+    "inference_seconds_per_sample": 2.0486333596636543e-06
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "optimized",
+    "config": {
+      "C": 1.0,
+      "gamma": 4.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 1.0,
+    "historical_holdout_accuracy": 1.0,
+    "historical_recorded_accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "training_seconds": 0.0003047919999517035,
+    "inference_seconds": 5.679199966834858e-05,
+    "inference_seconds_per_sample": 1.8930666556116194e-06
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "original",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 0.5555555555555556,
+    "historical_holdout_accuracy": 0.5333333333333333,
+    "historical_recorded_accuracy": 0.5333333333333333,
+    "balanced_accuracy": 0.5333333333333333,
+    "precision": 0.5294117647058824,
+    "recall": 0.6,
+    "f1": 0.5625,
+    "confusion_matrix": [
+      [
+        7,
+        8
+      ],
+      [
+        6,
+        9
+      ]
+    ],
+    "training_seconds": 0.00039033299981383607,
+    "inference_seconds": 6.349999966914766e-05,
+    "inference_seconds_per_sample": 2.1166666556382553e-06
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "optimized",
+    "config": {
+      "C": 0.1,
+      "gamma": 1.0,
+      "scale": "standard"
+    },
+    "train_accuracy": 0.5555555555555556,
+    "historical_holdout_accuracy": 0.5,
+    "historical_recorded_accuracy": 0.5333333333333333,
+    "balanced_accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 0.5333333333333333,
+    "f1": 0.5161290322580645,
+    "confusion_matrix": [
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "training_seconds": 0.0005207920003158506,
+    "inference_seconds": 8.762499965087045e-05,
+    "inference_seconds_per_sample": 2.920833321695682e-06
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "original",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 0.9888888888888889,
+    "historical_holdout_accuracy": 1.0,
+    "historical_recorded_accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "training_seconds": 0.00037754200093331747,
+    "inference_seconds": 7.145800009311642e-05,
+    "inference_seconds_per_sample": 2.381933336437214e-06
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "optimized",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 0.9888888888888889,
+    "historical_holdout_accuracy": 1.0,
+    "historical_recorded_accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "training_seconds": 0.0003182910004397854,
+    "inference_seconds": 6.179100091685541e-05,
+    "inference_seconds_per_sample": 2.059700030561847e-06
+  },
+  {
+    "dataset": "wine",
+    "family": "linear",
+    "variant": "original",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 1.0,
+    "historical_holdout_accuracy": 0.9393939393939394,
+    "historical_recorded_accuracy": 0.9393939393939394,
+    "balanced_accuracy": 0.9444444444444444,
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1": 0.9411764705882353,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        2,
+        16
+      ]
+    ],
+    "training_seconds": 0.0004015419999632286,
+    "inference_seconds": 6.883300011395477e-05,
+    "inference_seconds_per_sample": 2.0858484883016595e-06
+  },
+  {
+    "dataset": "wine",
+    "family": "linear",
+    "variant": "optimized",
+    "config": {
+      "C": 0.1,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 1.0,
+    "historical_holdout_accuracy": 0.9393939393939394,
+    "historical_recorded_accuracy": 0.9393939393939394,
+    "balanced_accuracy": 0.9444444444444444,
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1": 0.9411764705882353,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        2,
+        16
+      ]
+    ],
+    "training_seconds": 0.00032045799889601767,
+    "inference_seconds": 5.3792000471730717e-05,
+    "inference_seconds_per_sample": 1.6300606203554762e-06
+  },
+  {
+    "dataset": "wine",
+    "family": "rbf",
+    "variant": "original",
+    "config": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "scale": "angles"
+    },
+    "train_accuracy": 1.0,
+    "historical_holdout_accuracy": 0.9696969696969697,
+    "historical_recorded_accuracy": 0.9696969696969697,
+    "balanced_accuracy": 0.9722222222222222,
+    "precision": 1.0,
+    "recall": 0.9444444444444444,
+    "f1": 0.9714285714285714,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        1,
+        17
+      ]
+    ],
+    "training_seconds": 0.0003582499994081445,
+    "inference_seconds": 9.520899948256556e-05,
+    "inference_seconds_per_sample": 2.8851211964413808e-06
+  },
+  {
+    "dataset": "wine",
+    "family": "rbf",
+    "variant": "optimized",
+    "config": {
+      "C": 1.0,
+      "gamma": 0.25,
+      "scale": "angles"
+    },
+    "train_accuracy": 1.0,
+    "historical_holdout_accuracy": 0.9696969696969697,
+    "historical_recorded_accuracy": 0.9696969696969697,
+    "balanced_accuracy": 0.9722222222222222,
+    "precision": 1.0,
+    "recall": 0.9444444444444444,
+    "f1": 0.9714285714285714,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        1,
+        17
+      ]
+    ],
+    "training_seconds": 0.0003206669989594957,
+    "inference_seconds": 6.424999992304947e-05,
+    "inference_seconds_per_sample": 1.946969694637863e-06
+  }
+]

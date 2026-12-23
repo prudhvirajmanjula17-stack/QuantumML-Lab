@@ -1,0 +1,17 @@
+[
+  "figures/accuracy.png",
+  "figures/alignment.png",
+  "figures/circles_boundary.png",
+  "figures/circles_features.png",
+  "figures/circles_kernels.png",
+  "figures/circles_projected_svm_confusion.png",
+  "figures/inference_time.png",
+  "figures/moons_boundary.png",
+  "figures/moons_features.png",
+  "figures/moons_kernels.png",
+  "figures/moons_projected_svm_confusion.png",
+  "figures/training_time.png",
+  "figures/wine_features.png",
+  "figures/wine_kernels.png",
+  "figures/wine_projected_svm_confusion.png"
+]

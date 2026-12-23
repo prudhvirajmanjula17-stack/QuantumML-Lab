@@ -1,0 +1,13 @@
+{
+  "kta": 0.08465728423093959,
+  "effective_rank": 9.015080460101425,
+  "within_mean": 0.3599914808695278,
+  "between_mean": 0.3041862566688506,
+  "trainable_parameters": 60,
+  "feature_depth": 10,
+  "feature_gates": {
+    "u": 10,
+    "cx": 4
+  },
+  "fit_seconds": 0.015270207999492413
+}

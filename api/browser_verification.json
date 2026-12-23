@@ -1,0 +1,88 @@
+[
+  {
+    "id": "318472c4652c4d0f8522cb4139bf48d5",
+    "request": {
+      "dataset": "moons",
+      "model": "linear",
+      "variant": "original",
+      "seed": 42,
+      "overrides": {
+        "C": null,
+        "gamma": null,
+        "bandwidth": null,
+        "feature_reps": null,
+        "entanglement": null,
+        "map": null,
+        "ansatz_reps": null,
+        "optimizer": null,
+        "budget": null
+      },
+      "noise": null
+    },
+    "metrics": {
+      "accuracy": 0.9333333333333333,
+      "precision": 0.8823529411764706,
+      "recall": 1.0,
+      "f1": 0.9375,
+      "confusion_matrix": [
+        [
+          13,
+          2
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "balanced_accuracy": 0.9333333333333333,
+      "train_accuracy": 0.8444444444444444,
+      "training_seconds": 0.0004033330005768221,
+      "inference_seconds": 6.283299808274023e-05,
+      "inference_seconds_per_sample": 2.0944332694246745e-06
+    },
+    "protocol": "Local seeded holdout"
+  },
+  {
+    "id": "3824e88f1de6406aba870ed78c65f121",
+    "request": {
+      "dataset": "moons",
+      "model": "qsvc",
+      "variant": "original",
+      "seed": 42,
+      "overrides": {
+        "C": null,
+        "gamma": null,
+        "bandwidth": null,
+        "feature_reps": null,
+        "entanglement": null,
+        "map": null,
+        "ansatz_reps": null,
+        "optimizer": null,
+        "budget": null
+      },
+      "noise": null
+    },
+    "metrics": {
+      "accuracy": 0.7666666666666667,
+      "precision": 0.7222222222222222,
+      "recall": 0.8666666666666667,
+      "f1": 0.7878787878787878,
+      "confusion_matrix": [
+        [
+          10,
+          5
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "balanced_accuracy": 0.7666666666666666,
+      "train_accuracy": 0.8111111111111111,
+      "training_seconds": 0.017739708000590326,
+      "inference_seconds": 8.59159990795888e-05,
+      "inference_seconds_per_sample": 2.8638666359862932e-06
+    },
+    "protocol": "Local seeded holdout"
+  }
+]

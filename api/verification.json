@@ -1,0 +1,12 @@
+{
+  "passed": 71,
+  "failed": 0,
+  "skipped": 0,
+  "status": "passed",
+  "verified_at": "2026-12-21T14:50:17.092522+00:00",
+  "api": {
+    "passed": 28,
+    "failed": 0,
+    "skipped": 0
+  }
+}

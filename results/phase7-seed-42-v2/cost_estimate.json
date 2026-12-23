@@ -1,0 +1,28 @@
+{
+  "circuits_per_noise_run": {
+    "qsvc": 68606,
+    "pqk": 2220,
+    "vqc": 186
+  },
+  "noise_runs": 6,
+  "planned_circuits": 426072,
+  "planned_shots": 872595456,
+  "pilot_circuits": 512,
+  "pilot_shots": 1048576,
+  "pilot_seconds_per_circuit": {
+    "2": {
+      "shots": 0.0003491653750131718,
+      "gate": 0.0003256731718579431,
+      "readout": 0.0004970846406422424,
+      "combined": 0.0005113899687501089
+    },
+    "4": {
+      "shots": 0.00041221418749159966,
+      "gate": 0.0005290690156414257,
+      "readout": 0.0007629192812714791,
+      "combined": 0.0008848873593763074
+    }
+  },
+  "conservative_seconds": 377.02572698418203,
+  "note": "Single-thread Aer density-matrix pilot on training rows. Estimate uses slowest pilot rate; excludes serialization and plotting."
+}

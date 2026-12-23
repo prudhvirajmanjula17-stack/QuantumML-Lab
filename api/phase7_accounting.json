@@ -1,0 +1,26 @@
+{
+  "primary": {
+    "batches": 1920,
+    "circuits": 426072,
+    "shots": 872595456,
+    "seconds": 232.7188723039817
+  },
+  "optional": {
+    "batches": 482,
+    "circuits": 110640,
+    "shots": 201638400,
+    "seconds": 49.89806078300535
+  },
+  "primary_new_in_v2": 350262,
+  "primary_cached_in_v2": 75810,
+  "logical_evaluations": 536712,
+  "total_recorded_simulator_circuit_instances": 536712,
+  "total_sampled_shots": 1074233856,
+  "recorded_aer_submissions": 2402,
+  "distinct_primary_compiled_template_hashes": 15,
+  "globally_unique_bound_circuits": null,
+  "physical_hardware_executions": 0,
+  "completed_invocation_seconds": 256.34889729099996,
+  "interrupted_invocation_seconds": null,
+  "note": "Batch keys include scope, seed and input values. Distinct compiled templates are not globally unique bound circuits. Database rows record successful Aer batches; unrecorded interrupted work and pilot/tests are excluded. Shots are simulated samples, with no hardware executions."
+}

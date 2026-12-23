@@ -1,0 +1,1202 @@
+[
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.8583333333333333,
+    "precision": 0.864406779661017,
+    "recall": 0.85,
+    "f1": 0.8571428571428571,
+    "confusion_matrix": [
+      [
+        52,
+        8
+      ],
+      [
+        9,
+        51
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.8666666666666667,
+    "precision": 0.84375,
+    "recall": 0.9,
+    "f1": 0.8709677419354839,
+    "confusion_matrix": [
+      [
+        50,
+        10
+      ],
+      [
+        6,
+        54
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.875,
+    "precision": 0.8688524590163934,
+    "recall": 0.8833333333333333,
+    "f1": 0.8760330578512396,
+    "confusion_matrix": [
+      [
+        52,
+        8
+      ],
+      [
+        7,
+        53
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.85,
+    "precision": 0.85,
+    "recall": 0.85,
+    "f1": 0.85,
+    "confusion_matrix": [
+      [
+        51,
+        9
+      ],
+      [
+        9,
+        51
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.875,
+    "precision": 0.8571428571428571,
+    "recall": 0.9,
+    "f1": 0.8780487804878049,
+    "confusion_matrix": [
+      [
+        51,
+        9
+      ],
+      [
+        6,
+        54
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "linear",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.875,
+    "precision": 0.8688524590163934,
+    "recall": 0.8833333333333333,
+    "f1": 0.8760330578512396,
+    "confusion_matrix": [
+      [
+        52,
+        8
+      ],
+      [
+        7,
+        53
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.9666666666666667,
+    "precision": 0.9375,
+    "recall": 1.0,
+    "f1": 0.967741935483871,
+    "confusion_matrix": [
+      [
+        56,
+        4
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.9666666666666667,
+    "precision": 0.9516129032258065,
+    "recall": 0.9833333333333333,
+    "f1": 0.9672131147540983,
+    "confusion_matrix": [
+      [
+        57,
+        3
+      ],
+      [
+        1,
+        59
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.9833333333333333,
+    "precision": 0.9833333333333333,
+    "recall": 0.9833333333333333,
+    "f1": 0.9833333333333333,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        1,
+        59
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.9916666666666667,
+    "precision": 0.9836065573770492,
+    "recall": 1.0,
+    "f1": 0.9917355371900827,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.9916666666666667,
+    "precision": 1.0,
+    "recall": 0.9833333333333333,
+    "f1": 0.9915966386554622,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        1,
+        59
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "rbf",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.9916666666666667,
+    "precision": 1.0,
+    "recall": 0.9833333333333333,
+    "f1": 0.9915966386554622,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        1,
+        59
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.7916666666666666,
+    "precision": 0.7611940298507462,
+    "recall": 0.85,
+    "f1": 0.8031496062992126,
+    "confusion_matrix": [
+      [
+        44,
+        16
+      ],
+      [
+        9,
+        51
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.7666666666666667,
+    "precision": 0.7222222222222222,
+    "recall": 0.8666666666666667,
+    "f1": 0.7878787878787878,
+    "confusion_matrix": [
+      [
+        40,
+        20
+      ],
+      [
+        8,
+        52
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.8416666666666667,
+    "precision": 0.8153846153846154,
+    "recall": 0.8833333333333333,
+    "f1": 0.848,
+    "confusion_matrix": [
+      [
+        48,
+        12
+      ],
+      [
+        7,
+        53
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.9666666666666667,
+    "precision": 0.9666666666666667,
+    "recall": 0.9666666666666667,
+    "f1": 0.9666666666666667,
+    "confusion_matrix": [
+      [
+        58,
+        2
+      ],
+      [
+        2,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.9583333333333334,
+    "precision": 0.9824561403508771,
+    "recall": 0.9333333333333333,
+    "f1": 0.9572649572649573,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        4,
+        56
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "qsvc",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.975,
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.9743589743589743,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        3,
+        57
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.7,
+    "precision": 0.7608695652173914,
+    "recall": 0.5833333333333334,
+    "f1": 0.660377358490566,
+    "confusion_matrix": [
+      [
+        49,
+        11
+      ],
+      [
+        25,
+        35
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.6333333333333333,
+    "precision": 0.66,
+    "recall": 0.55,
+    "f1": 0.6,
+    "confusion_matrix": [
+      [
+        43,
+        17
+      ],
+      [
+        27,
+        33
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.6666666666666666,
+    "precision": 0.75,
+    "recall": 0.5,
+    "f1": 0.6,
+    "confusion_matrix": [
+      [
+        50,
+        10
+      ],
+      [
+        30,
+        30
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.9583333333333334,
+    "precision": 0.9508196721311475,
+    "recall": 0.9666666666666667,
+    "f1": 0.9586776859504132,
+    "confusion_matrix": [
+      [
+        57,
+        3
+      ],
+      [
+        2,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.9166666666666666,
+    "precision": 0.9166666666666666,
+    "recall": 0.9166666666666666,
+    "f1": 0.9166666666666666,
+    "confusion_matrix": [
+      [
+        55,
+        5
+      ],
+      [
+        5,
+        55
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "pqk",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.9583333333333334,
+    "precision": 0.9661016949152542,
+    "recall": 0.95,
+    "f1": 0.957983193277311,
+    "confusion_matrix": [
+      [
+        58,
+        2
+      ],
+      [
+        3,
+        57
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.725,
+    "precision": 0.7547169811320755,
+    "recall": 0.6666666666666666,
+    "f1": 0.7079646017699115,
+    "confusion_matrix": [
+      [
+        47,
+        13
+      ],
+      [
+        20,
+        40
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.7,
+    "precision": 0.6714285714285714,
+    "recall": 0.7833333333333333,
+    "f1": 0.7230769230769231,
+    "confusion_matrix": [
+      [
+        37,
+        23
+      ],
+      [
+        13,
+        47
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.6916666666666667,
+    "precision": 0.7017543859649122,
+    "recall": 0.6666666666666666,
+    "f1": 0.6837606837606838,
+    "confusion_matrix": [
+      [
+        43,
+        17
+      ],
+      [
+        20,
+        40
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.7833333333333333,
+    "precision": 0.8148148148148148,
+    "recall": 0.7333333333333333,
+    "f1": 0.7719298245614035,
+    "confusion_matrix": [
+      [
+        50,
+        10
+      ],
+      [
+        16,
+        44
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.7166666666666667,
+    "precision": 0.7241379310344828,
+    "recall": 0.7,
+    "f1": 0.711864406779661,
+    "confusion_matrix": [
+      [
+        44,
+        16
+      ],
+      [
+        18,
+        42
+      ]
+    ]
+  },
+  {
+    "dataset": "moons",
+    "family": "vqc",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.775,
+    "precision": 0.8235294117647058,
+    "recall": 0.7,
+    "f1": 0.7567567567567568,
+    "confusion_matrix": [
+      [
+        51,
+        9
+      ],
+      [
+        18,
+        42
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.525,
+    "precision": 0.52,
+    "recall": 0.65,
+    "f1": 0.5777777777777777,
+    "confusion_matrix": [
+      [
+        24,
+        36
+      ],
+      [
+        21,
+        39
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.5333333333333333,
+    "precision": 0.527027027027027,
+    "recall": 0.65,
+    "f1": 0.582089552238806,
+    "confusion_matrix": [
+      [
+        25,
+        35
+      ],
+      [
+        21,
+        39
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.5333333333333333,
+    "precision": 0.527027027027027,
+    "recall": 0.65,
+    "f1": 0.582089552238806,
+    "confusion_matrix": [
+      [
+        25,
+        35
+      ],
+      [
+        21,
+        39
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.5416666666666666,
+    "precision": 0.5333333333333333,
+    "recall": 0.6666666666666666,
+    "f1": 0.5925925925925926,
+    "confusion_matrix": [
+      [
+        25,
+        35
+      ],
+      [
+        20,
+        40
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.5416666666666666,
+    "precision": 0.5324675324675324,
+    "recall": 0.6833333333333333,
+    "f1": 0.5985401459854015,
+    "confusion_matrix": [
+      [
+        24,
+        36
+      ],
+      [
+        19,
+        41
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "linear",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.525,
+    "precision": 0.52,
+    "recall": 0.65,
+    "f1": 0.5777777777777777,
+    "confusion_matrix": [
+      [
+        24,
+        36
+      ],
+      [
+        21,
+        39
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.9833333333333333,
+    "precision": 0.9833333333333333,
+    "recall": 0.9833333333333333,
+    "f1": 0.9833333333333333,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        1,
+        59
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "rbf",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.9833333333333333,
+    "precision": 0.9833333333333333,
+    "recall": 0.9833333333333333,
+    "f1": 0.9833333333333333,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        1,
+        59
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.825,
+    "precision": 0.7910447761194029,
+    "recall": 0.8833333333333333,
+    "f1": 0.8346456692913385,
+    "confusion_matrix": [
+      [
+        46,
+        14
+      ],
+      [
+        7,
+        53
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.7666666666666667,
+    "precision": 0.75,
+    "recall": 0.8,
+    "f1": 0.7741935483870968,
+    "confusion_matrix": [
+      [
+        44,
+        16
+      ],
+      [
+        12,
+        48
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.8,
+    "precision": 0.78125,
+    "recall": 0.8333333333333334,
+    "f1": 0.8064516129032258,
+    "confusion_matrix": [
+      [
+        46,
+        14
+      ],
+      [
+        10,
+        50
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.9916666666666667,
+    "precision": 0.9836065573770492,
+    "recall": 1.0,
+    "f1": 0.9917355371900827,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "qsvc",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.9916666666666667,
+    "precision": 0.9836065573770492,
+    "recall": 1.0,
+    "f1": 0.9917355371900827,
+    "confusion_matrix": [
+      [
+        59,
+        1
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.6416666666666667,
+    "precision": 0.6491228070175439,
+    "recall": 0.6166666666666667,
+    "f1": 0.6324786324786325,
+    "confusion_matrix": [
+      [
+        40,
+        20
+      ],
+      [
+        23,
+        37
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.6666666666666666,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "confusion_matrix": [
+      [
+        40,
+        20
+      ],
+      [
+        20,
+        40
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.625,
+    "precision": 0.6415094339622641,
+    "recall": 0.5666666666666667,
+    "f1": 0.6017699115044248,
+    "confusion_matrix": [
+      [
+        41,
+        19
+      ],
+      [
+        26,
+        34
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.9833333333333333,
+    "precision": 0.967741935483871,
+    "recall": 1.0,
+    "f1": 0.9836065573770492,
+    "confusion_matrix": [
+      [
+        58,
+        2
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.9833333333333333,
+    "precision": 1.0,
+    "recall": 0.9666666666666667,
+    "f1": 0.9830508474576272,
+    "confusion_matrix": [
+      [
+        60,
+        0
+      ],
+      [
+        2,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "pqk",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.9833333333333333,
+    "precision": 0.967741935483871,
+    "recall": 1.0,
+    "f1": 0.9836065573770492,
+    "confusion_matrix": [
+      [
+        58,
+        2
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "original",
+    "seed": 101,
+    "accuracy": 0.85,
+    "precision": 0.8088235294117647,
+    "recall": 0.9166666666666666,
+    "f1": 0.859375,
+    "confusion_matrix": [
+      [
+        47,
+        13
+      ],
+      [
+        5,
+        55
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "original",
+    "seed": 202,
+    "accuracy": 0.7666666666666667,
+    "precision": 0.7666666666666667,
+    "recall": 0.7666666666666667,
+    "f1": 0.7666666666666667,
+    "confusion_matrix": [
+      [
+        46,
+        14
+      ],
+      [
+        14,
+        46
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "original",
+    "seed": 303,
+    "accuracy": 0.7666666666666667,
+    "precision": 0.75,
+    "recall": 0.8,
+    "f1": 0.7741935483870968,
+    "confusion_matrix": [
+      [
+        44,
+        16
+      ],
+      [
+        12,
+        48
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "optimized",
+    "seed": 101,
+    "accuracy": 0.8583333333333333,
+    "precision": 0.7792207792207793,
+    "recall": 1.0,
+    "f1": 0.8759124087591241,
+    "confusion_matrix": [
+      [
+        43,
+        17
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "optimized",
+    "seed": 202,
+    "accuracy": 0.875,
+    "precision": 0.8,
+    "recall": 1.0,
+    "f1": 0.8888888888888888,
+    "confusion_matrix": [
+      [
+        45,
+        15
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  {
+    "dataset": "circles",
+    "family": "vqc",
+    "variant": "optimized",
+    "seed": 303,
+    "accuracy": 0.85,
+    "precision": 0.7692307692307693,
+    "recall": 1.0,
+    "f1": 0.8695652173913043,
+    "confusion_matrix": [
+      [
+        42,
+        18
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  }
+]

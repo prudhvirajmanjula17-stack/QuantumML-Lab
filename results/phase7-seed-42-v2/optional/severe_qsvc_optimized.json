@@ -1,0 +1,199 @@
+{
+  "level": "severe",
+  "family": "qsvc",
+  "variant": "optimized",
+  "noise": {
+    "mode": "combined",
+    "cx": 0.05,
+    "readout": 0.1,
+    "shots": 2048,
+    "seed": 42,
+    "transpiler_seed": 42
+  },
+  "metrics": {
+    "ideal": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "balanced_accuracy": 1.0
+    },
+    "mitigation": {
+      "raw": {
+        "accuracy": 0.9666666666666667,
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1": 0.967741935483871,
+        "confusion_matrix": [
+          [
+            14,
+            1
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "balanced_accuracy": 0.9666666666666667,
+        "prediction_disagreement": 0.03333333333333333,
+        "classifier_fit_seconds": 0.00033858299866551533,
+        "classifier_predict_seconds": 4.8333000449929386e-05,
+        "solver_status": 0,
+        "solver_iterations": [
+          119
+        ],
+        "diagnostics": {
+          "diagonal_mean": 0.6215711805555556,
+          "diagonal_min": 0.5830078125,
+          "diagonal_max": 0.64794921875,
+          "test_diagonal_mean": 0.622021484375,
+          "symmetry_max_error": 0.07470703125,
+          "min_eigenvalue": -0.12603824515254491,
+          "negative_eigenvalues": 38,
+          "effective_rank": 4.727959476220623,
+          "off_diagonal_mae": 0.16448684966427546,
+          "kta": 0.07885489471530176
+        }
+      },
+      "symmetric": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            15,
+            0
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "balanced_accuracy": 1.0,
+        "prediction_disagreement": 0.0,
+        "classifier_fit_seconds": 0.0002626250006869668,
+        "classifier_predict_seconds": 4.937499943480361e-05,
+        "solver_status": 0,
+        "solver_iterations": [
+          71
+        ],
+        "diagnostics": {
+          "diagonal_mean": 0.6215711805555556,
+          "diagonal_min": 0.5830078125,
+          "diagonal_max": 0.64794921875,
+          "test_diagonal_mean": 0.622021484375,
+          "symmetry_max_error": 0.0,
+          "min_eigenvalue": -0.12603824515254491,
+          "negative_eigenvalues": 38,
+          "effective_rank": 4.727959476220623,
+          "off_diagonal_mae": 0.16433893601458163,
+          "kta": 0.07885489471530176
+        }
+      },
+      "normalized": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+          [
+            15,
+            0
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "balanced_accuracy": 1.0,
+        "prediction_disagreement": 0.0,
+        "classifier_fit_seconds": 0.000218999999560765,
+        "classifier_predict_seconds": 4.308299867261667e-05,
+        "solver_status": 0,
+        "solver_iterations": [
+          63
+        ],
+        "diagnostics": {
+          "diagonal_mean": 1.0,
+          "diagonal_min": 1.0,
+          "diagonal_max": 1.0,
+          "test_diagonal_mean": 0.622021484375,
+          "symmetry_max_error": 0.0,
+          "min_eigenvalue": -0.204058905182331,
+          "negative_eigenvalues": 38,
+          "effective_rank": 4.730561296165027,
+          "off_diagonal_mae": 0.09551994014807767,
+          "kta": 0.07879275967453292
+        }
+      },
+      "psd": {
+        "accuracy": 0.9333333333333333,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333,
+        "confusion_matrix": [
+          [
+            14,
+            1
+          ],
+          [
+            1,
+            14
+          ]
+        ],
+        "balanced_accuracy": 0.9333333333333333,
+        "prediction_disagreement": 0.06666666666666667,
+        "classifier_fit_seconds": 0.00021875000129512046,
+        "classifier_predict_seconds": 4.162500044913031e-05,
+        "solver_status": 0,
+        "solver_iterations": [
+          130
+        ],
+        "diagnostics": {
+          "diagonal_mean": 1.0376536718574076,
+          "diagonal_min": 1.0077613128592662,
+          "diagonal_max": 1.0808923946168205,
+          "test_diagonal_mean": 0.622021484375,
+          "symmetry_max_error": 2.220446049250313e-16,
+          "min_eigenvalue": -3.438411505749665e-15,
+          "negative_eigenvalues": 0,
+          "effective_rank": 4.73056129616506,
+          "off_diagonal_mae": 0.09505021921421904,
+          "kta": 0.07896189139086082
+        }
+      }
+    },
+    "timing": {
+      "train_kernel_seconds": 4.123825500000748,
+      "test_kernel_seconds": 1.3902999160000036,
+      "ideal_training_seconds": 0.010664499999620602,
+      "ideal_inference_seconds": 0.0035792910002783174
+    },
+    "raw_diagnostics": {
+      "diagonal_mean": 0.6215711805555556,
+      "diagonal_min": 0.5830078125,
+      "diagonal_max": 0.64794921875,
+      "test_diagonal_mean": 0.622021484375,
+      "symmetry_max_error": 0.07470703125,
+      "min_eigenvalue": -0.12603824515254491,
+      "negative_eigenvalues": 38,
+      "effective_rank": 4.727959476220623,
+      "off_diagonal_mae": 0.16448684966427546,
+      "kta": 0.07885489471530176
+    }
+  },
+  "executed_circuits": 10830,
+  "cached_circuits": 0,
+  "simulation_seconds": 5.47175395999875
+}

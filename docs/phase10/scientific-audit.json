@@ -1,0 +1,33 @@
+{
+  "historical_rows": 30,
+  "fresh_rows": 60,
+  "noise_rows": 108,
+  "trial_records": 3630,
+  "trial_stages": {
+    "screen": 3396,
+    "outer": 45,
+    "outer-baseline": 45,
+    "finalist": 144
+  },
+  "planned_progress_total": 3600,
+  "search_seconds": 65.68605720800042,
+  "primary": {
+    "batches": 1920,
+    "circuits": 426072,
+    "shots": 872595456,
+    "aer_seconds": 232.7188723039817
+  },
+  "optional": {
+    "batches": 482,
+    "circuits": 110640,
+    "shots": 201638400,
+    "aer_seconds": 49.89806078300535
+  },
+  "primary_new": 350262,
+  "primary_cached": 75810,
+  "total_circuits": 536712,
+  "total_shots": 1074233856,
+  "completed_invocation_seconds": 256.34889729099996,
+  "interrupted_wall_seconds": null,
+  "physical_hardware_executions": 0
+}

@@ -1,0 +1,126 @@
+{
+  "dependency_versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "model": "VQC",
+      "qubits": 2,
+      "trainable_parameters": 8,
+      "initial_loss": 1.2278111146445074,
+      "final_loss": 0.7349163613457094,
+      "train_accuracy": 0.7444444444444445,
+      "test_accuracy": 0.6666666666666666,
+      "precision": 0.6923076923076923,
+      "recall": 0.6,
+      "f1": 0.6428571428571429,
+      "confusion_matrix": [
+        [
+          11,
+          4
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "training_seconds": 2.8534670839999308,
+      "inference_seconds": 0.008498499999404885,
+      "inference_seconds_per_sample": 0.00028328333331349617,
+      "objective_evaluations": 112,
+      "optimizer": {
+        "success": true,
+        "status": 0,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 112,
+        "nit": null
+      },
+      "dataset": "moons",
+      "split_seed": 42,
+      "repeat": false
+    },
+    {
+      "seed": 42,
+      "model": "VQC",
+      "qubits": 2,
+      "trainable_parameters": 8,
+      "initial_loss": 1.3048914339341262,
+      "final_loss": 0.6890808341504057,
+      "train_accuracy": 0.7777777777777778,
+      "test_accuracy": 0.8,
+      "precision": 0.7647058823529411,
+      "recall": 0.8666666666666667,
+      "f1": 0.8125,
+      "confusion_matrix": [
+        [
+          11,
+          4
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "training_seconds": 3.640679749998526,
+      "inference_seconds": 0.008904708000045503,
+      "inference_seconds_per_sample": 0.0002968236000015168,
+      "objective_evaluations": 141,
+      "optimizer": {
+        "success": true,
+        "status": 0,
+        "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+        "nfev": 141,
+        "nit": null
+      },
+      "dataset": "circles",
+      "split_seed": 42,
+      "repeat": false
+    },
+    {
+      "seed": 42,
+      "model": "VQC",
+      "qubits": 4,
+      "trainable_parameters": 16,
+      "initial_loss": 1.0003984259973917,
+      "final_loss": 0.8582962514106512,
+      "train_accuracy": 0.7216494845360825,
+      "test_accuracy": 0.8181818181818182,
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1": 0.8235294117647058,
+      "confusion_matrix": [
+        [
+          13,
+          2
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "training_seconds": 10.873906417000399,
+      "inference_seconds": 0.026312374999179156,
+      "inference_seconds_per_sample": 0.0007973446969448229,
+      "objective_evaluations": 150,
+      "optimizer": {
+        "success": false,
+        "status": 3,
+        "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+        "nfev": 150,
+        "nit": null
+      },
+      "dataset": "wine",
+      "split_seed": 42,
+      "repeat": false
+    }
+  ]
+}

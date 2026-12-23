@@ -1,0 +1,350 @@
+{
+  "moons": {
+    "train_rows": 90,
+    "feature_dimensions": [
+      90,
+      6
+    ],
+    "feature_range": [
+      -0.9873470844370225,
+      0.9999999999999993
+    ],
+    "projection_max_error": 4.440892098500626e-16,
+    "compute_uncompute_error": 5.551115123125783e-17,
+    "analytic_zz_infidelity": 1.7763568394002505e-15,
+    "state_norm_error": 1.2212453270876722e-15,
+    "native_vqc_probability_error": 2.220446049250313e-16,
+    "gradient_max_error": 3.6474046005707805e-11,
+    "projected_class_mean_distance": 0.516296765374142,
+    "projected_within_sum_squares": 106.16505261017028,
+    "highest_fidelity_pairs": [
+      {
+        "fidelity": 0.9994366572057135,
+        "input_distance": 0.02139446526580218,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9972541246641591,
+        "input_distance": 0.03688679553931276,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9949441376151242,
+        "input_distance": 0.0388647126570689,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9949381086970448,
+        "input_distance": 0.05027255815181572,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9922649088898475,
+        "input_distance": 0.0596351963060861,
+        "same_class": true
+      }
+    ],
+    "bandwidth": [
+      {
+        "bandwidth": 0.1,
+        "kta": 0.01034378762684406,
+        "within": 0.8884913618178673,
+        "between": 0.8725445337430716,
+        "near_identical_pairs": 0,
+        "effective_rank": 1.5318302736698657
+      },
+      {
+        "bandwidth": 0.25,
+        "kta": 0.08666585707495651,
+        "within": 0.5901831406736305,
+        "between": 0.4921756048244308,
+        "near_identical_pairs": 0,
+        "effective_rank": 3.7388658380218196
+      },
+      {
+        "bandwidth": 0.5,
+        "kta": 0.10815504639510494,
+        "within": 0.5982753528481018,
+        "between": 0.47686598345406706,
+        "near_identical_pairs": 0,
+        "effective_rank": 4.573294067239989
+      },
+      {
+        "bandwidth": 0.75,
+        "kta": 0.12894593130567356,
+        "within": 0.3873917065454824,
+        "between": 0.2891318494990458,
+        "near_identical_pairs": 0,
+        "effective_rank": 8.02672081833316
+      },
+      {
+        "bandwidth": 1.0,
+        "kta": 0.08465728423093959,
+        "within": 0.3599914808695278,
+        "between": 0.3041862566688506,
+        "near_identical_pairs": 0,
+        "effective_rank": 9.015080460101425
+      },
+      {
+        "bandwidth": 1.5,
+        "kta": 0.040058582209448586,
+        "within": 0.3542256747799001,
+        "between": 0.33429559775744994,
+        "near_identical_pairs": 0,
+        "effective_rank": 8.696241354950422
+      },
+      {
+        "bandwidth": 2.0,
+        "kta": 0.028634906149238415,
+        "within": 0.33781366931779555,
+        "between": 0.3283604208694835,
+        "near_identical_pairs": 0,
+        "effective_rank": 8.929241603672478
+      }
+    ],
+    "vqc_training_probability_max_differences": [
+      0.0,
+      8.070694821071811e-05,
+      3.9220540202222764e-05,
+      8.126660213747527e-05
+    ],
+    "vqc_weight_max_differences": [
+      0.0,
+      6.209886102434025,
+      5.779607218787556,
+      5.866558674843235
+    ]
+  },
+  "circles": {
+    "train_rows": 90,
+    "feature_dimensions": [
+      90,
+      6
+    ],
+    "feature_range": [
+      -0.9858682592444352,
+      0.9999999999999991
+    ],
+    "projection_max_error": 3.3306690738754696e-16,
+    "compute_uncompute_error": 1.1102230246251565e-16,
+    "analytic_zz_infidelity": 1.7763568394002505e-15,
+    "state_norm_error": 1.4432899320127035e-15,
+    "native_vqc_probability_error": 2.220446049250313e-16,
+    "gradient_max_error": 4.1080761015166445e-10,
+    "projected_class_mean_distance": 0.41033007510907527,
+    "projected_within_sum_squares": 117.00384538768978,
+    "highest_fidelity_pairs": [
+      {
+        "fidelity": 0.9982319995024035,
+        "input_distance": 0.04439767713028175,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9972142945785053,
+        "input_distance": 0.016631740849259762,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9930254365946727,
+        "input_distance": 0.12313152129517113,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9880687064922905,
+        "input_distance": 0.06620930148783093,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.9866786656694629,
+        "input_distance": 0.20702035981876735,
+        "same_class": true
+      }
+    ],
+    "bandwidth": [
+      {
+        "bandwidth": 0.1,
+        "kta": 0.011268262561055968,
+        "within": 0.7871715384919433,
+        "between": 0.7736131035906972,
+        "near_identical_pairs": 0,
+        "effective_rank": 1.8623222737683653
+      },
+      {
+        "bandwidth": 0.25,
+        "kta": 0.05878476925123441,
+        "within": 0.49109709919228045,
+        "between": 0.43527839884581754,
+        "near_identical_pairs": 0,
+        "effective_rank": 4.1372386872641975
+      },
+      {
+        "bandwidth": 0.5,
+        "kta": 0.1545805827183715,
+        "within": 0.5589537720189661,
+        "between": 0.3977127360398872,
+        "near_identical_pairs": 0,
+        "effective_rank": 5.436591040878518
+      },
+      {
+        "bandwidth": 0.75,
+        "kta": 0.09840861067863214,
+        "within": 0.363592811172025,
+        "between": 0.2942034741128189,
+        "near_identical_pairs": 0,
+        "effective_rank": 8.491989531305785
+      },
+      {
+        "bandwidth": 1.0,
+        "kta": 0.08104248267568834,
+        "within": 0.3729304775246095,
+        "between": 0.31715719340229914,
+        "near_identical_pairs": 0,
+        "effective_rank": 8.548183713558602
+      },
+      {
+        "bandwidth": 1.5,
+        "kta": 0.041800619484081036,
+        "within": 0.30377928741189786,
+        "between": 0.28691597207626574,
+        "near_identical_pairs": 0,
+        "effective_rank": 9.86307954605774
+      },
+      {
+        "bandwidth": 2.0,
+        "kta": 0.0829020920586014,
+        "within": 0.30490170375109255,
+        "between": 0.25891001389728613,
+        "near_identical_pairs": 0,
+        "effective_rank": 10.441131740983355
+      }
+    ],
+    "vqc_training_probability_max_differences": [
+      0.0,
+      5.056633563071955e-05,
+      6.058633516659029e-05,
+      5.7295112128485925e-05
+    ],
+    "vqc_weight_max_differences": [
+      0.0,
+      6.092068003166517,
+      5.03805100057388,
+      7.546223549407284
+    ]
+  },
+  "wine": {
+    "train_rows": 97,
+    "feature_dimensions": [
+      97,
+      12
+    ],
+    "feature_range": [
+      -0.9944702940682237,
+      0.9999999999999989
+    ],
+    "projection_max_error": 3.3306690738754696e-16,
+    "compute_uncompute_error": 2.7755575615628914e-17,
+    "analytic_zz_infidelity": 2.6645352591003757e-15,
+    "state_norm_error": 1.9984014443252818e-15,
+    "native_vqc_probability_error": 1.1102230246251565e-16,
+    "gradient_max_error": 3.117549621234339e-11,
+    "projected_class_mean_distance": 0.28782086357133685,
+    "projected_within_sum_squares": 174.19045625678658,
+    "highest_fidelity_pairs": [
+      {
+        "fidelity": 0.9006431590822991,
+        "input_distance": 0.21104966090392743,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.8976849046629769,
+        "input_distance": 0.22205797705311,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.815505258420022,
+        "input_distance": 0.1945719250691126,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.7841525186308614,
+        "input_distance": 0.2347161223444447,
+        "same_class": true
+      },
+      {
+        "fidelity": 0.6993887213922557,
+        "input_distance": 0.347958023602296,
+        "same_class": true
+      }
+    ],
+    "bandwidth": [
+      {
+        "bandwidth": 0.1,
+        "kta": 0.088317351713173,
+        "within": 0.6727867051779285,
+        "between": 0.5721689249359527,
+        "near_identical_pairs": 0,
+        "effective_rank": 3.8422139757311404
+      },
+      {
+        "bandwidth": 0.25,
+        "kta": 0.2219938151524774,
+        "within": 0.22799969478663742,
+        "between": 0.1191582017384056,
+        "near_identical_pairs": 0,
+        "effective_rank": 22.10192158981708
+      },
+      {
+        "bandwidth": 0.5,
+        "kta": 0.11660120645211237,
+        "within": 0.17839963794289165,
+        "between": 0.13804638577962589,
+        "near_identical_pairs": 0,
+        "effective_rank": 33.75319982055706
+      },
+      {
+        "bandwidth": 0.75,
+        "kta": 0.11297190042269066,
+        "within": 0.09814814655726407,
+        "between": 0.07968900291998242,
+        "near_identical_pairs": 0,
+        "effective_rank": 53.8958060916275
+      },
+      {
+        "bandwidth": 1.0,
+        "kta": 0.0848686403953654,
+        "within": 0.08490704519215904,
+        "between": 0.07811298053228714,
+        "near_identical_pairs": 0,
+        "effective_rank": 59.65563731564044
+      },
+      {
+        "bandwidth": 1.5,
+        "kta": 0.09366148528769125,
+        "within": 0.0946136824088794,
+        "between": 0.08323438554630314,
+        "near_identical_pairs": 0,
+        "effective_rank": 56.11173656237563
+      },
+      {
+        "bandwidth": 2.0,
+        "kta": 0.05935531290646614,
+        "within": 0.0946569033369321,
+        "between": 0.09459398937326732,
+        "near_identical_pairs": 0,
+        "effective_rank": 55.829627606109476
+      }
+    ],
+    "vqc_training_probability_max_differences": [
+      0.0,
+      0.3417165582177404,
+      0.4472517844860704,
+      0.2790758474748145
+    ],
+    "vqc_weight_max_differences": [
+      0.0,
+      4.470838650384558,
+      4.323767066710183,
+      5.780182837759811
+    ]
+  }
+}

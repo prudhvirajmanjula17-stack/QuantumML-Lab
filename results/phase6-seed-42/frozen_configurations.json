@@ -1,0 +1,191 @@
+{
+  "plan_fingerprint": "4787cfefecdc68fc6cbe3d7154950423aa78aa37012352e4151257423eea2541",
+  "configurations": {
+    "moons": {
+      "linear": {
+        "config": {
+          "C": 0.1,
+          "gamma": 1.0,
+          "scale": "standard"
+        },
+        "index": 5,
+        "score": 0.8444444444444444
+      },
+      "rbf": {
+        "config": {
+          "C": 1.0,
+          "gamma": 4.0,
+          "scale": "angles"
+        },
+        "index": 6,
+        "score": 1.0
+      },
+      "qsvc": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.5,
+          "C": 10.0
+        },
+        "index": 17,
+        "score": 0.9666666666666668
+      },
+      "pqk": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.5,
+          "C": 10.0,
+          "gamma": 1.0,
+          "gamma_rule": "dimension",
+          "standardize": false,
+          "observables": "xyz"
+        },
+        "index": 17,
+        "score": 0.9444444444444445
+      },
+      "vqc": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 1.0,
+          "ansatz": "su2",
+          "ansatz_reps": 2,
+          "optimizer": "COBYLA",
+          "budget": 150,
+          "initialization": "uniform",
+          "readout": "parity"
+        },
+        "index": 10,
+        "score": 0.7592592592592592
+      }
+    },
+    "circles": {
+      "linear": {
+        "config": {
+          "C": 0.1,
+          "gamma": 1.0,
+          "scale": "standard"
+        },
+        "index": 5,
+        "score": 0.5555555555555555
+      },
+      "rbf": {
+        "config": {
+          "C": 1.0,
+          "gamma": 1.0,
+          "scale": "angles"
+        },
+        "index": 0,
+        "score": 0.9888888888888889
+      },
+      "qsvc": {
+        "config": {
+          "map": "z",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 1.0,
+          "C": 1.0
+        },
+        "index": 10,
+        "score": 0.9888888888888889
+      },
+      "pqk": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.5,
+          "C": 10.0,
+          "gamma": 1.0,
+          "gamma_rule": "dimension",
+          "standardize": false,
+          "observables": "xyz"
+        },
+        "index": 17,
+        "score": 0.9666666666666668
+      },
+      "vqc": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.5,
+          "ansatz": "real",
+          "ansatz_reps": 3,
+          "optimizer": "COBYLA",
+          "budget": 150,
+          "initialization": "uniform",
+          "readout": "parity"
+        },
+        "index": 2,
+        "score": 0.8777777777777778
+      }
+    },
+    "wine": {
+      "linear": {
+        "config": {
+          "C": 0.1,
+          "gamma": 1.0,
+          "scale": "angles"
+        },
+        "index": 2,
+        "score": 0.9679738562091503
+      },
+      "rbf": {
+        "config": {
+          "C": 1.0,
+          "gamma": 0.25,
+          "scale": "angles"
+        },
+        "index": 5,
+        "score": 0.9679738562091503
+      },
+      "qsvc": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.1,
+          "C": 1.0
+        },
+        "index": 1,
+        "score": 0.8946623093681917
+      },
+      "pqk": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.25,
+          "C": 10.0,
+          "gamma": 1.0,
+          "gamma_rule": "dimension",
+          "standardize": false,
+          "observables": "xyz"
+        },
+        "index": 18,
+        "score": 0.8946623093681917
+      },
+      "vqc": {
+        "config": {
+          "map": "zz",
+          "feature_reps": 2,
+          "entanglement": "linear",
+          "bandwidth": 0.25,
+          "ansatz": "real",
+          "ansatz_reps": 3,
+          "optimizer": "COBYLA",
+          "budget": 150,
+          "initialization": "uniform",
+          "readout": "parity"
+        },
+        "index": 1,
+        "score": 0.8074955908289242
+      }
+    }
+  }
+}

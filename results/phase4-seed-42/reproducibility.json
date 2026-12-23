@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "moons",
+    "max_weight_difference": 0.0,
+    "max_loss_history_difference": 0.0,
+    "predictions_equal": true
+  },
+  {
+    "dataset": "circles",
+    "max_weight_difference": 0.0,
+    "max_loss_history_difference": 0.0,
+    "predictions_equal": true
+  },
+  {
+    "dataset": "wine",
+    "max_weight_difference": 0.0,
+    "max_loss_history_difference": 0.0,
+    "predictions_equal": true
+  }
+]

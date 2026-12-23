@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "model": "VQC",
+  "qubits": 2,
+  "trainable_parameters": 8,
+  "initial_loss": 1.2278111146445074,
+  "final_loss": 0.7349163613457094,
+  "train_accuracy": 0.7444444444444445,
+  "test_accuracy": 0.6666666666666666,
+  "precision": 0.6923076923076923,
+  "recall": 0.6,
+  "f1": 0.6428571428571429,
+  "confusion_matrix": [
+    [
+      11,
+      4
+    ],
+    [
+      6,
+      9
+    ]
+  ],
+  "training_seconds": 2.890899542000625,
+  "inference_seconds": 0.009604458000467275,
+  "inference_seconds_per_sample": 0.0003201486000155758,
+  "objective_evaluations": 112,
+  "optimizer": {
+    "success": true,
+    "status": 0,
+    "message": "Return from COBYLA because the trust region radius reaches its lower bound.",
+    "nfev": 112,
+    "nit": null
+  },
+  "dataset": "moons",
+  "split_seed": 42,
+  "repeat": true
+}

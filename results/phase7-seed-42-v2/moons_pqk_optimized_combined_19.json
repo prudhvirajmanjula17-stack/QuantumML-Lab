@@ -1,0 +1,108 @@
+{
+  "dataset": "moons",
+  "family": "pqk",
+  "variant": "optimized",
+  "mode": "combined",
+  "seed": 19,
+  "config": {
+    "map": "zz",
+    "feature_reps": 2,
+    "entanglement": "linear",
+    "bandwidth": 0.5,
+    "C": 10.0,
+    "gamma": 1.0,
+    "gamma_rule": "dimension",
+    "standardize": false,
+    "observables": "xyz"
+  },
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "balanced_accuracy": 1.0,
+    "prediction_disagreement": 0.0,
+    "ideal": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "balanced_accuracy": 1.0
+    },
+    "feature_mae": 0.056696838295028466,
+    "feature_rmse": 0.06731554248313684,
+    "kta": 0.04408005778159424,
+    "ideal_kta": 0.05525243752225263,
+    "effective_rank": 2.448076568095233,
+    "gamma": 0.16666666666666666,
+    "train_feature_seconds": 0.14006658299877017,
+    "test_feature_seconds": 0.047673874998508836,
+    "train_kernel_seconds": 0.00017962499987334013,
+    "test_kernel_seconds": 9.595899973646738e-05,
+    "fit_seconds": 0.00028583299899764825,
+    "predict_seconds": 5.166700066183694e-05,
+    "training_seconds": 0.14053204099764116,
+    "inference_seconds": 0.04782150099890714
+  },
+  "executed_circuits": 360,
+  "cached_circuits": 0,
+  "simulation_seconds": 0.18355350199817622,
+  "cached_simulation_seconds": 0.0,
+  "wall_seconds": 0.20605062499998894,
+  "gate_metadata": {
+    "239420ac285ab7567852c756dcaecc7e0f6e67373c88251152f2fd3756470fe0": {
+      "depth": 12,
+      "gates": {
+        "h": 6,
+        "p": 6,
+        "cx": 4,
+        "measure": 2,
+        "barrier": 1
+      },
+      "qubits": 2
+    },
+    "3c0a487cf8e1e2292b02a19776694cee0df9043ea2e83fd5b1676e0adf2968b5": {
+      "depth": 13,
+      "gates": {
+        "h": 6,
+        "p": 6,
+        "cx": 4,
+        "sdg": 2,
+        "measure": 2,
+        "barrier": 1
+      },
+      "qubits": 2
+    },
+    "8ee41c2d6dc194309697d578ae66ad7275006d939f35426607bdd88d30a3d8b0": {
+      "depth": 11,
+      "gates": {
+        "p": 6,
+        "h": 4,
+        "cx": 4,
+        "measure": 2,
+        "barrier": 1
+      },
+      "qubits": 2
+    }
+  }
+}

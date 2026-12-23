@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "source": "./results/phase2-seed-42",
+  "dependency_versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "simulation": "local exact statevector via QMLSampler compute\u2013uncompute",
+  "feature_map": {
+    "reps": 2,
+    "entanglement": "linear"
+  },
+  "C": 1.0,
+  "kta": "uncentered Frobenius alignment, labels -1/+1",
+  "timing": "single fit and test-batch predict, native kernel costs included; preprocessing and plotting excluded",
+  "training_accuracy": "equivalent precomputed SVC using native training Gram"
+}

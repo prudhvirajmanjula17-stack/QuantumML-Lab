@@ -1,0 +1,482 @@
+[
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "linear",
+    "variant": "original",
+    "accuracy": 0.8583333333333333,
+    "balanced_accuracy": 0.8583333333333334
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "linear",
+    "variant": "original",
+    "accuracy": 0.8666666666666667,
+    "balanced_accuracy": 0.8666666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "linear",
+    "variant": "original",
+    "accuracy": 0.875,
+    "balanced_accuracy": 0.875
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "linear",
+    "variant": "optimized",
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.85
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "linear",
+    "variant": "optimized",
+    "accuracy": 0.875,
+    "balanced_accuracy": 0.875
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "linear",
+    "variant": "optimized",
+    "accuracy": 0.875,
+    "balanced_accuracy": 0.875
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "rbf",
+    "variant": "original",
+    "accuracy": 0.9666666666666667,
+    "balanced_accuracy": 0.9666666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "rbf",
+    "variant": "original",
+    "accuracy": 0.9666666666666667,
+    "balanced_accuracy": 0.9666666666666666
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "rbf",
+    "variant": "original",
+    "accuracy": 0.9833333333333333,
+    "balanced_accuracy": 0.9833333333333333
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "rbf",
+    "variant": "optimized",
+    "accuracy": 0.9916666666666667,
+    "balanced_accuracy": 0.9916666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "rbf",
+    "variant": "optimized",
+    "accuracy": 0.9916666666666667,
+    "balanced_accuracy": 0.9916666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "rbf",
+    "variant": "optimized",
+    "accuracy": 0.9916666666666667,
+    "balanced_accuracy": 0.9916666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "qsvc",
+    "variant": "original",
+    "accuracy": 0.7916666666666666,
+    "balanced_accuracy": 0.7916666666666666
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "qsvc",
+    "variant": "original",
+    "accuracy": 0.7666666666666667,
+    "balanced_accuracy": 0.7666666666666666
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "qsvc",
+    "variant": "original",
+    "accuracy": 0.8416666666666667,
+    "balanced_accuracy": 0.8416666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "qsvc",
+    "variant": "optimized",
+    "accuracy": 0.9666666666666667,
+    "balanced_accuracy": 0.9666666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "qsvc",
+    "variant": "optimized",
+    "accuracy": 0.9583333333333334,
+    "balanced_accuracy": 0.9583333333333333
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "qsvc",
+    "variant": "optimized",
+    "accuracy": 0.975,
+    "balanced_accuracy": 0.975
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "pqk",
+    "variant": "original",
+    "accuracy": 0.7,
+    "balanced_accuracy": 0.7
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "pqk",
+    "variant": "original",
+    "accuracy": 0.6333333333333333,
+    "balanced_accuracy": 0.6333333333333333
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "pqk",
+    "variant": "original",
+    "accuracy": 0.6666666666666666,
+    "balanced_accuracy": 0.6666666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "pqk",
+    "variant": "optimized",
+    "accuracy": 0.9583333333333334,
+    "balanced_accuracy": 0.9583333333333333
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "pqk",
+    "variant": "optimized",
+    "accuracy": 0.9166666666666666,
+    "balanced_accuracy": 0.9166666666666666
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "pqk",
+    "variant": "optimized",
+    "accuracy": 0.9583333333333334,
+    "balanced_accuracy": 0.9583333333333333
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "vqc",
+    "variant": "original",
+    "accuracy": 0.725,
+    "balanced_accuracy": 0.725
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "vqc",
+    "variant": "original",
+    "accuracy": 0.7,
+    "balanced_accuracy": 0.7
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "vqc",
+    "variant": "original",
+    "accuracy": 0.6916666666666667,
+    "balanced_accuracy": 0.6916666666666667
+  },
+  {
+    "dataset": "moons",
+    "seed": 101,
+    "family": "vqc",
+    "variant": "optimized",
+    "accuracy": 0.7833333333333333,
+    "balanced_accuracy": 0.7833333333333333
+  },
+  {
+    "dataset": "moons",
+    "seed": 202,
+    "family": "vqc",
+    "variant": "optimized",
+    "accuracy": 0.7166666666666667,
+    "balanced_accuracy": 0.7166666666666666
+  },
+  {
+    "dataset": "moons",
+    "seed": 303,
+    "family": "vqc",
+    "variant": "optimized",
+    "accuracy": 0.775,
+    "balanced_accuracy": 0.7749999999999999
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "linear",
+    "variant": "original",
+    "accuracy": 0.525,
+    "balanced_accuracy": 0.525
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "linear",
+    "variant": "original",
+    "accuracy": 0.5333333333333333,
+    "balanced_accuracy": 0.5333333333333333
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "linear",
+    "variant": "original",
+    "accuracy": 0.5333333333333333,
+    "balanced_accuracy": 0.5333333333333333
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "linear",
+    "variant": "optimized",
+    "accuracy": 0.5416666666666666,
+    "balanced_accuracy": 0.5416666666666666
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "linear",
+    "variant": "optimized",
+    "accuracy": 0.5416666666666666,
+    "balanced_accuracy": 0.5416666666666667
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "linear",
+    "variant": "optimized",
+    "accuracy": 0.525,
+    "balanced_accuracy": 0.525
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "rbf",
+    "variant": "original",
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "rbf",
+    "variant": "original",
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "rbf",
+    "variant": "original",
+    "accuracy": 0.9833333333333333,
+    "balanced_accuracy": 0.9833333333333333
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "rbf",
+    "variant": "optimized",
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "rbf",
+    "variant": "optimized",
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "rbf",
+    "variant": "optimized",
+    "accuracy": 0.9833333333333333,
+    "balanced_accuracy": 0.9833333333333333
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "qsvc",
+    "variant": "original",
+    "accuracy": 0.825,
+    "balanced_accuracy": 0.825
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "qsvc",
+    "variant": "original",
+    "accuracy": 0.7666666666666667,
+    "balanced_accuracy": 0.7666666666666666
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "qsvc",
+    "variant": "original",
+    "accuracy": 0.8,
+    "balanced_accuracy": 0.8
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "qsvc",
+    "variant": "optimized",
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "qsvc",
+    "variant": "optimized",
+    "accuracy": 0.9916666666666667,
+    "balanced_accuracy": 0.9916666666666667
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "qsvc",
+    "variant": "optimized",
+    "accuracy": 0.9916666666666667,
+    "balanced_accuracy": 0.9916666666666667
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "pqk",
+    "variant": "original",
+    "accuracy": 0.6416666666666667,
+    "balanced_accuracy": 0.6416666666666666
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "pqk",
+    "variant": "original",
+    "accuracy": 0.6666666666666666,
+    "balanced_accuracy": 0.6666666666666666
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "pqk",
+    "variant": "original",
+    "accuracy": 0.625,
+    "balanced_accuracy": 0.625
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "pqk",
+    "variant": "optimized",
+    "accuracy": 0.9833333333333333,
+    "balanced_accuracy": 0.9833333333333334
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "pqk",
+    "variant": "optimized",
+    "accuracy": 0.9833333333333333,
+    "balanced_accuracy": 0.9833333333333334
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "pqk",
+    "variant": "optimized",
+    "accuracy": 0.9833333333333333,
+    "balanced_accuracy": 0.9833333333333334
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "vqc",
+    "variant": "original",
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.85
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "vqc",
+    "variant": "original",
+    "accuracy": 0.7666666666666667,
+    "balanced_accuracy": 0.7666666666666667
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "vqc",
+    "variant": "original",
+    "accuracy": 0.7666666666666667,
+    "balanced_accuracy": 0.7666666666666666
+  },
+  {
+    "dataset": "circles",
+    "seed": 101,
+    "family": "vqc",
+    "variant": "optimized",
+    "accuracy": 0.8583333333333333,
+    "balanced_accuracy": 0.8583333333333334
+  },
+  {
+    "dataset": "circles",
+    "seed": 202,
+    "family": "vqc",
+    "variant": "optimized",
+    "accuracy": 0.875,
+    "balanced_accuracy": 0.875
+  },
+  {
+    "dataset": "circles",
+    "seed": 303,
+    "family": "vqc",
+    "variant": "optimized",
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.85
+  }
+]

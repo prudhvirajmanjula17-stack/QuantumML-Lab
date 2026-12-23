@@ -1,0 +1,52 @@
+{
+  "python_tests": {
+    "exit_code": 0,
+    "seconds": 7.09
+  },
+  "scientific_audit": {
+    "exit_code": 0,
+    "seconds": 0.84
+  },
+  "pip_check": {
+    "exit_code": 0,
+    "seconds": 0.13
+  },
+  "create_audit_env": {
+    "exit_code": 0,
+    "seconds": 0.94
+  },
+  "install_pip_audit": {
+    "exit_code": 0,
+    "seconds": 4.46
+  },
+  "pip_audit": {
+    "exit_code": 1,
+    "seconds": 12.55
+  },
+  "advisories": [
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "id": "CVE-2026-137940",
+      "fix_versions": [],
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ]
+    }
+  ],
+  "npm_audit": {
+    "exit_code": 0,
+    "seconds": 0.77
+  },
+  "npm_vulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "historical_results_sha256_before": "e30c572bc439dee62a98bdf098f1d3885f6699301b8dc4a31acb4112919b605a",
+  "historical_results_sha256_after": "e30c572bc439dee62a98bdf098f1d3885f6699301b8dc4a31acb4112919b605a",
+  "historical_results_unchanged": true
+}

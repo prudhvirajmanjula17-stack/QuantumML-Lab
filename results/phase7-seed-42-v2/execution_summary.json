@@ -1,0 +1,8 @@
+{
+  "executed_circuits": 426072,
+  "shots": 872595456,
+  "aer_seconds": 232.7188723039817,
+  "batches": 1920,
+  "invocation_seconds": 205.508959625,
+  "note": "Database totals include completed prior invocations; wall time is this invocation only."
+}

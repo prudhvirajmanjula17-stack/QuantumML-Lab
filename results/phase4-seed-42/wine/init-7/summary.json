@@ -1,0 +1,37 @@
+{
+  "seed": 7,
+  "model": "VQC",
+  "qubits": 4,
+  "trainable_parameters": 16,
+  "initial_loss": 1.0819423402370927,
+  "final_loss": 0.8431721882721345,
+  "train_accuracy": 0.7010309278350515,
+  "test_accuracy": 0.6363636363636364,
+  "precision": 0.6875,
+  "recall": 0.6111111111111112,
+  "f1": 0.6470588235294118,
+  "confusion_matrix": [
+    [
+      10,
+      5
+    ],
+    [
+      7,
+      11
+    ]
+  ],
+  "training_seconds": 10.885278374998961,
+  "inference_seconds": 0.027178665999599616,
+  "inference_seconds_per_sample": 0.0008235959393818066,
+  "objective_evaluations": 150,
+  "optimizer": {
+    "success": false,
+    "status": 3,
+    "message": "Return from COBYLA because the objective function has been evaluated MAXFUN times.",
+    "nfev": 150,
+    "nit": null
+  },
+  "dataset": "wine",
+  "split_seed": 42,
+  "repeat": false
+}

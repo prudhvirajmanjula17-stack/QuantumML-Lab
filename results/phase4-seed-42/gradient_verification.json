@@ -1,0 +1,20 @@
+{
+  "moons": {
+    "probability_max_error": 2.769078855102691e-10,
+    "loss_max_error": 1.853199815826656e-10,
+    "step": 1e-06,
+    "native_probability_max_error": 8.215650382226158e-13
+  },
+  "circles": {
+    "probability_max_error": 4.1218622959249274e-10,
+    "loss_max_error": 4.4995118742008344e-10,
+    "step": 1e-06,
+    "native_probability_max_error": 1.4413609195074173e-12
+  },
+  "wine": {
+    "probability_max_error": 1.8099360898915506e-10,
+    "loss_max_error": 2.453284103642872e-10,
+    "step": 1e-06,
+    "native_probability_max_error": 2.059130643772278e-12
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "moons": {
+    "input_centroid_separation": 1.763077163732315,
+    "projected_centroid_separation": 0.47536791895138586,
+    "mean_local_distance_within": 1.4800068389046888,
+    "mean_local_distance_between": 1.5631126020622574,
+    "mean_fidelity_within": 0.3599914808695278,
+    "mean_fidelity_between": 0.3041862566688506,
+    "far_cross_class_pairs": 885,
+    "far_cross_class_fidelity_above_095": 0,
+    "far_cross_class_fidelity_above_099": 0
+  },
+  "circles": {
+    "input_centroid_separation": 0.055462459483540706,
+    "projected_centroid_separation": 0.3598773690200303,
+    "mean_local_distance_within": 1.5553957466361437,
+    "mean_local_distance_between": 1.6103817999694734,
+    "mean_fidelity_within": 0.3729304775246095,
+    "mean_fidelity_between": 0.31715719340229914,
+    "far_cross_class_pairs": 490,
+    "far_cross_class_fidelity_above_095": 0,
+    "far_cross_class_fidelity_above_099": 0
+  },
+  "wine": {
+    "input_centroid_separation": 1.3859580359472417,
+    "projected_centroid_separation": 0.21478104975063295,
+    "mean_local_distance_within": 1.867539733903899,
+    "mean_local_distance_between": 1.8683037590686162,
+    "mean_fidelity_within": 0.08490704519215904,
+    "mean_fidelity_between": 0.07811298053228714,
+    "far_cross_class_pairs": 862,
+    "far_cross_class_fidelity_above_095": 0,
+    "far_cross_class_fidelity_above_099": 0
+  }
+}

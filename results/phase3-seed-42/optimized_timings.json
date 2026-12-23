@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "moons",
+    "backend": "cached_statevector_precomputed_svc",
+    "train_kernel_seconds": 0.010666583000784158,
+    "classifier_fit_seconds": 0.0003699589997268049,
+    "training_seconds": 0.011036542000510963,
+    "inference_seconds": 0.0035297079994052183,
+    "inference_seconds_per_sample": 0.00011765693331350728,
+    "cache_info": {
+      "hits": 90,
+      "misses": 120,
+      "maxsize": 4096,
+      "currsize": 120
+    }
+  },
+  {
+    "dataset": "circles",
+    "backend": "cached_statevector_precomputed_svc",
+    "train_kernel_seconds": 0.010568083000180195,
+    "classifier_fit_seconds": 0.0004375829994387459,
+    "training_seconds": 0.011005665999618941,
+    "inference_seconds": 0.003554332999556209,
+    "inference_seconds_per_sample": 0.00011847776665187363,
+    "cache_info": {
+      "hits": 90,
+      "misses": 120,
+      "maxsize": 4096,
+      "currsize": 120
+    }
+  },
+  {
+    "dataset": "wine",
+    "backend": "cached_statevector_precomputed_svc",
+    "train_kernel_seconds": 0.025197207998644444,
+    "classifier_fit_seconds": 0.0004074160005984595,
+    "training_seconds": 0.025604623999242904,
+    "inference_seconds": 0.00875475000066217,
+    "inference_seconds_per_sample": 0.0002652954545655203,
+    "cache_info": {
+      "hits": 97,
+      "misses": 130,
+      "maxsize": 4096,
+      "currsize": 130
+    }
+  }
+]

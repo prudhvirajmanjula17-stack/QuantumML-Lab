@@ -1,0 +1,49 @@
+{
+  "create_venv": {
+    "exit_code": 0,
+    "seconds": 0.97
+  },
+  "install_python_lock": {
+    "exit_code": 0,
+    "seconds": 41.48
+  },
+  "pip_check": {
+    "exit_code": 0,
+    "seconds": 0.15
+  },
+  "clean_python_tests": {
+    "exit_code": 0,
+    "seconds": 29.37
+  },
+  "install_auditor": {
+    "exit_code": 0,
+    "seconds": 7.68
+  },
+  "python_advisory_audit": {
+    "exit_code": 1,
+    "seconds": 13.03
+  },
+  "python_advisories": [
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "vulns": [
+        {
+          "id": "CVE-2026-137940",
+          "fix_versions": [],
+          "aliases": [
+            "GHSA-rr9w-vmjp-9cg9"
+          ]
+        }
+      ]
+    }
+  ],
+  "clean_npm_ci": {
+    "exit_code": 0,
+    "seconds": 2.09
+  },
+  "clean_npm_ls": {
+    "exit_code": 0,
+    "seconds": 0.13
+  }
+}

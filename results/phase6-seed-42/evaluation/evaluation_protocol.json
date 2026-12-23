@@ -1,0 +1,12 @@
+{
+  "historical": "Previously observed holdout, never used for selection",
+  "fresh_seeds": [
+    101,
+    202,
+    303
+  ],
+  "fresh": "Independent generated samples; original training fitted models",
+  "wine": "No independent external dataset",
+  "timing": "Final fit includes fold cache construction, quantum simulation and diagnostics; inference includes encoding. Original VQC uses saved Phase 4 weights after refit diagnostics.",
+  "search_fingerprint": "4787cfefecdc68fc6cbe3d7154950423aa78aa37012352e4151257423eea2541"
+}

@@ -1,0 +1,26 @@
+{
+  "moons": {
+    "self_overlap": 0.999999999999998,
+    "pair_circuit": 0.20715885040214085,
+    "pair_statevector": 0.20715885040214083,
+    "pair_sampled": 0.2110595703125,
+    "shots": 8192,
+    "seed": 42
+  },
+  "circles": {
+    "self_overlap": 0.9999999999999984,
+    "pair_circuit": 0.3711264314712997,
+    "pair_statevector": 0.3711264314712997,
+    "pair_sampled": 0.3758544921875,
+    "shots": 8192,
+    "seed": 42
+  },
+  "wine": {
+    "self_overlap": 0.9999999999999971,
+    "pair_circuit": 0.10269228181197483,
+    "pair_statevector": 0.10269228181197483,
+    "pair_sampled": 0.1005859375,
+    "shots": 8192,
+    "seed": 42
+  }
+}

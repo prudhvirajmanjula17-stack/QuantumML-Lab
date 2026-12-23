@@ -1,0 +1,24 @@
+{
+  "sqlite_records": 3630,
+  "jsonl_equal": true,
+  "replayed_scores_equal": 3630,
+  "unique_family_configurations": 97,
+  "trial_stages": {
+    "screen": 3396,
+    "outer": 45,
+    "outer-baseline": 45,
+    "finalist": 144
+  },
+  "logical_distinct_encoding_scopes": 509,
+  "logical_distinct_kernel_scopes": 1308,
+  "cache_note": "Logical cache keys, not measured cache hits or circuit executions. C variations reuse kernels; VQC optimizer evaluations are additional.",
+  "search_seconds": 65.68605720800042,
+  "search_scope": "After plan setup through fold fitting, prediction, cache use, SQLite writes, progress logging, fold/score and JSONL export. Excludes preflight, final evaluation and plotting.",
+  "replay_seconds": 65.84610950000024,
+  "folds_verified": true,
+  "frozen_configs_replayed_equal": true,
+  "source_hash_verified": true,
+  "freeze_note": "Evaluation code requires frozen_configurations.json before reading historical snapshots. Original file timestamps are supporting evidence, not a signed chronology.",
+  "frozen_mtime": 1797857874.0865104,
+  "evaluation_protocol_mtime": 1797857882.4103072
+}

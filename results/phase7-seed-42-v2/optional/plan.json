@@ -1,0 +1,8 @@
+{
+  "dataset": "moons",
+  "tasks": 22,
+  "planned_circuits": 110640,
+  "estimated_seconds": 97.91640000000001,
+  "estimate_note": "Conservative pilot rate, excludes serialization and plotting.",
+  "note": "Seed 42 only. Noise sweep includes all three quantum families and both variants. Shot sweep uses original QSVC. Handbook/2048 references come from the primary run."
+}

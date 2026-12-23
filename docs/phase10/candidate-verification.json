@@ -1,0 +1,10 @@
+{
+  "python_tests_passed": 139,
+  "browser_tests_passed": 11,
+  "startup_shutdown": "passed",
+  "dependency_environment": "existing locked environment via temporary symlinks",
+  "clean_install": "separately verified in temporary environments",
+  "git_ignore_check": "all candidate manifest files eligible in a temporary Git repository",
+  "secret_scan": "pattern scan and manual review, no matching credentials or absolute home paths",
+  "production_build": "passed in source workspace with the same frontend lock"
+}

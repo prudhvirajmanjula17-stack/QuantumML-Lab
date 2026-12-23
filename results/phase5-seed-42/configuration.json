@@ -1,0 +1,23 @@
+{
+  "split_seed": 42,
+  "C": 1.0,
+  "gamma": "1 / (3 * number of qubits), predeclared",
+  "feature_map": "ZZ reps=2 linear",
+  "simulation": "exact local Qiskit Statevector; no shots or noise",
+  "pauli_order": "qubit-major, X Y Z; qubit 0 rightmost in Pauli string",
+  "source": "./results/phase2-seed-42",
+  "phase3": "./results/phase3-seed-42",
+  "phase4": "./results/phase4-seed-42",
+  "versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "timing": "Cold feature extraction, kernel construction, SVC fit; inference includes test extraction and cross kernel. Historical timings from prior phases."
+}

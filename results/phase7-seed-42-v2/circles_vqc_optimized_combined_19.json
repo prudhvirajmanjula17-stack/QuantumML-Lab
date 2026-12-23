@@ -1,0 +1,78 @@
+{
+  "dataset": "circles",
+  "family": "vqc",
+  "variant": "optimized",
+  "mode": "combined",
+  "seed": 19,
+  "config": {
+    "map": "zz",
+    "feature_reps": 2,
+    "entanglement": "linear",
+    "bandwidth": 0.5,
+    "ansatz": "real",
+    "ansatz_reps": 3,
+    "optimizer": "COBYLA",
+    "budget": 150,
+    "initialization": "uniform",
+    "readout": "parity"
+  },
+  "metrics": {
+    "accuracy": 0.8666666666666667,
+    "precision": 0.7894736842105263,
+    "recall": 1.0,
+    "f1": 0.8823529411764706,
+    "confusion_matrix": [
+      [
+        11,
+        4
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "balanced_accuracy": 0.8666666666666667,
+    "prediction_disagreement": 0.0,
+    "ideal": {
+      "accuracy": 0.8666666666666667,
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "f1": 0.8823529411764706,
+      "confusion_matrix": [
+        [
+          11,
+          4
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "balanced_accuracy": 0.8666666666666667
+    },
+    "cross_entropy": 0.6864323233205935,
+    "ideal_cross_entropy": 0.6488359992254273,
+    "probability_mae": 0.0566831432861624,
+    "probability_rmse": 0.05934018186080886,
+    "inference_seconds": 0.01570079199882457
+  },
+  "executed_circuits": 30,
+  "cached_circuits": 0,
+  "simulation_seconds": 0.015141500000027008,
+  "cached_simulation_seconds": 0.0,
+  "wall_seconds": 0.022025374999429914,
+  "gate_metadata": {
+    "f914ab43bff2098b3ef2dc04710afc5508187a82382dcab7c39d083a6a6a3dd5": {
+      "depth": 18,
+      "gates": {
+        "ry": 8,
+        "cx": 7,
+        "p": 6,
+        "h": 4,
+        "measure": 2,
+        "barrier": 1
+      },
+      "qubits": 2
+    }
+  }
+}

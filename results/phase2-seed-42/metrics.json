@@ -1,0 +1,273 @@
+{
+  "dependency_versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "runs": [
+    {
+      "dataset": "moons",
+      "seed": 42,
+      "model": "SVC_linear",
+      "hyperparameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "linear",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "train_samples": 90,
+      "test_samples": 30,
+      "features": 2,
+      "train_accuracy": 0.8444444444444444,
+      "test_accuracy": 0.9333333333333333,
+      "training_seconds": 0.0006000419998599682,
+      "inference_seconds": 8.304199945996515e-05,
+      "inference_seconds_per_sample": 2.7680666486655053e-06,
+      "precision": 0.8823529411764706,
+      "recall": 1.0,
+      "f1": 0.9375,
+      "confusion_matrix": [
+        [
+          13,
+          2
+        ],
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "dataset": "moons",
+      "seed": 42,
+      "model": "SVC_rbf",
+      "hyperparameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "train_samples": 90,
+      "test_samples": 30,
+      "features": 2,
+      "train_accuracy": 0.9666666666666667,
+      "test_accuracy": 1.0,
+      "training_seconds": 0.0003255420015193522,
+      "inference_seconds": 7.012500100245234e-05,
+      "inference_seconds_per_sample": 2.337500033415078e-06,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "dataset": "circles",
+      "seed": 42,
+      "model": "SVC_linear",
+      "hyperparameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "linear",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "train_samples": 90,
+      "test_samples": 30,
+      "features": 2,
+      "train_accuracy": 0.5555555555555556,
+      "test_accuracy": 0.5333333333333333,
+      "training_seconds": 0.0005224579999776324,
+      "inference_seconds": 8.604200047557242e-05,
+      "inference_seconds_per_sample": 2.8680666825190806e-06,
+      "precision": 0.5294117647058824,
+      "recall": 0.6,
+      "f1": 0.5625,
+      "confusion_matrix": [
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ]
+    },
+    {
+      "dataset": "circles",
+      "seed": 42,
+      "model": "SVC_rbf",
+      "hyperparameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "train_samples": 90,
+      "test_samples": 30,
+      "features": 2,
+      "train_accuracy": 0.9888888888888889,
+      "test_accuracy": 1.0,
+      "training_seconds": 0.0003093329996772809,
+      "inference_seconds": 6.179199954203796e-05,
+      "inference_seconds_per_sample": 2.059733318067932e-06,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "dataset": "wine",
+      "seed": 42,
+      "model": "SVC_linear",
+      "hyperparameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "linear",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "train_samples": 97,
+      "test_samples": 33,
+      "features": 4,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9393939393939394,
+      "training_seconds": 0.0004986670010111993,
+      "inference_seconds": 8.837499990477227e-05,
+      "inference_seconds_per_sample": 2.678030300144614e-06,
+      "precision": 1.0,
+      "recall": 0.8888888888888888,
+      "f1": 0.9411764705882353,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          2,
+          16
+        ]
+      ]
+    },
+    {
+      "dataset": "wine",
+      "seed": 42,
+      "model": "SVC_rbf",
+      "hyperparameters": {
+        "C": 1.0,
+        "break_ties": false,
+        "cache_size": 200,
+        "class_weight": null,
+        "coef0": 0.0,
+        "decision_function_shape": "ovr",
+        "degree": 3,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "max_iter": -1,
+        "probability": "deprecated",
+        "random_state": 42,
+        "shrinking": true,
+        "tol": 0.001,
+        "verbose": false
+      },
+      "train_samples": 97,
+      "test_samples": 33,
+      "features": 4,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9696969696969697,
+      "training_seconds": 0.00031245799982571043,
+      "inference_seconds": 6.320899956335779e-05,
+      "inference_seconds_per_sample": 1.91542422919266e-06,
+      "precision": 1.0,
+      "recall": 0.9444444444444444,
+      "f1": 0.9714285714285714,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          17
+        ]
+      ]
+    }
+  ]
+}

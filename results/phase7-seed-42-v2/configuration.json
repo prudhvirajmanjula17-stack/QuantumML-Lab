@@ -1,0 +1,71 @@
+{
+  "source": "./results/phase2-seed-42",
+  "phase6_hash": "1c4ae5cc5da782d19654b0272c2569eac112308ea4fa89fc8f4f0cda63d2536b",
+  "split_hash": "20e27e9f75ac69358999d4924da91cf89d4a572d7e88996f406d6467d3c617d7",
+  "noise": [
+    {
+      "mode": "shots",
+      "cx": 0.015,
+      "readout": 0.03,
+      "shots": 2048,
+      "seed": 42,
+      "transpiler_seed": 42
+    },
+    {
+      "mode": "gate",
+      "cx": 0.015,
+      "readout": 0.03,
+      "shots": 2048,
+      "seed": 42,
+      "transpiler_seed": 42
+    },
+    {
+      "mode": "readout",
+      "cx": 0.015,
+      "readout": 0.03,
+      "shots": 2048,
+      "seed": 42,
+      "transpiler_seed": 42
+    },
+    {
+      "mode": "combined",
+      "cx": 0.015,
+      "readout": 0.03,
+      "shots": 2048,
+      "seed": 42,
+      "transpiler_seed": 42
+    },
+    {
+      "mode": "combined",
+      "cx": 0.015,
+      "readout": 0.03,
+      "shots": 2048,
+      "seed": 7,
+      "transpiler_seed": 42
+    },
+    {
+      "mode": "combined",
+      "cx": 0.015,
+      "readout": 0.03,
+      "shots": 2048,
+      "seed": 19,
+      "transpiler_seed": 42
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "weights_hash": "ca5d6f6dfcf243fc9f72cd7e9a14348af0662dd103f9deb0776a5c318bbd3913",
+  "basis": "h,p,cx,ry,rz,rx,x,sdg; optimization_level=0",
+  "simulation": "Aer density_matrix, 1 thread, symmetric readout, CX depolarizing",
+  "mitigation_solver_max_iter": 10000,
+  "code_hash": "f851d03944a4898a773549021ed1648d181cd0620b4647b6dbc61b25cad7d0cd"
+}

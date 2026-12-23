@@ -1,0 +1,65 @@
+{
+  "moons": {
+    "shape": [
+      90,
+      90
+    ],
+    "symmetry_error": 0.0,
+    "diagonal_error": 0.0,
+    "min_eigenvalue": -1.1212520641335692e-11,
+    "min_value": 1.9943448933190666e-05,
+    "max_value": 1.0,
+    "tolerance": 1e-09,
+    "test_shape": [
+      30,
+      90
+    ],
+    "test_min": 0.00015285040171875153,
+    "test_max": 0.9997925504594605,
+    "optimized_train_max_abs_error": 2.469136006766348e-12,
+    "optimized_test_max_abs_error": 2.6895152771544417e-12,
+    "precomputed_predictions_equal": true
+  },
+  "circles": {
+    "shape": [
+      90,
+      90
+    ],
+    "symmetry_error": 0.0,
+    "diagonal_error": 0.0,
+    "min_eigenvalue": -1.1931425088524694e-11,
+    "min_value": 0.00044914593490830157,
+    "max_value": 1.0,
+    "tolerance": 1e-09,
+    "test_shape": [
+      30,
+      90
+    ],
+    "test_min": 0.00019189171871403232,
+    "test_max": 0.9998951828438294,
+    "optimized_train_max_abs_error": 2.7243762801276716e-12,
+    "optimized_test_max_abs_error": 2.7331470420222104e-12,
+    "precomputed_predictions_equal": true
+  },
+  "wine": {
+    "shape": [
+      97,
+      97
+    ],
+    "symmetry_error": 0.0,
+    "diagonal_error": 0.0,
+    "min_eigenvalue": 0.04102869650734412,
+    "min_value": 4.0228227589977905e-05,
+    "max_value": 1.0,
+    "tolerance": 1e-09,
+    "test_shape": [
+      33,
+      97
+    ],
+    "test_min": 6.4836713136173785e-06,
+    "test_max": 0.8283712050870236,
+    "optimized_train_max_abs_error": 6.196487767340386e-12,
+    "optimized_test_max_abs_error": 6.1205485124560255e-12,
+    "precomputed_predictions_equal": true
+  }
+}

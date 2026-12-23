@@ -1,0 +1,108 @@
+{
+  "dataset": "wine",
+  "family": "pqk",
+  "variant": "original",
+  "mode": "gate",
+  "seed": 42,
+  "config": {
+    "map": "zz",
+    "feature_reps": 2,
+    "entanglement": "linear",
+    "bandwidth": 1.0,
+    "C": 1.0,
+    "gamma": 1.0,
+    "gamma_rule": "dimension",
+    "standardize": false,
+    "observables": "xyz"
+  },
+  "metrics": {
+    "accuracy": 0.6060606060606061,
+    "precision": 0.5862068965517241,
+    "recall": 0.9444444444444444,
+    "f1": 0.723404255319149,
+    "confusion_matrix": [
+      [
+        3,
+        12
+      ],
+      [
+        1,
+        17
+      ]
+    ],
+    "balanced_accuracy": 0.5722222222222222,
+    "prediction_disagreement": 0.06060606060606061,
+    "ideal": {
+      "accuracy": 0.6666666666666666,
+      "precision": 0.6296296296296297,
+      "recall": 0.9444444444444444,
+      "f1": 0.7555555555555555,
+      "confusion_matrix": [
+        [
+          5,
+          10
+        ],
+        [
+          1,
+          17
+        ]
+      ],
+      "balanced_accuracy": 0.6388888888888888
+    },
+    "feature_mae": 0.03537473063392721,
+    "feature_rmse": 0.04430891039669447,
+    "kta": 0.011189509136155172,
+    "ideal_kta": 0.011823400584169428,
+    "effective_rank": 3.0785657180334343,
+    "gamma": 0.08333333333333333,
+    "train_feature_seconds": 0.13073008299943467,
+    "test_feature_seconds": 0.046362417000636924,
+    "train_kernel_seconds": 0.00017425000078219455,
+    "test_kernel_seconds": 9.88749998214189e-05,
+    "fit_seconds": 0.0002885840003727935,
+    "predict_seconds": 5.9916999816778116e-05,
+    "training_seconds": 0.13119291700058966,
+    "inference_seconds": 0.04652120900027512
+  },
+  "executed_circuits": 390,
+  "cached_circuits": 0,
+  "simulation_seconds": 0.17212070699679316,
+  "cached_simulation_seconds": 0.0,
+  "wall_seconds": 0.21441650000087975,
+  "gate_metadata": {
+    "68733503dd2356f564a1bb65cca7b5f37134738ea8e5475dcc37e9696b61e6af": {
+      "depth": 21,
+      "gates": {
+        "p": 14,
+        "h": 12,
+        "cx": 12,
+        "measure": 4,
+        "barrier": 1
+      },
+      "qubits": 4
+    },
+    "273d87b354aaacf8d83e14e073e79270ae7abf1f0acac601ba3cab51f0bc2b93": {
+      "depth": 22,
+      "gates": {
+        "p": 14,
+        "h": 12,
+        "cx": 12,
+        "sdg": 4,
+        "measure": 4,
+        "barrier": 1
+      },
+      "qubits": 4
+    },
+    "134ac74568e593bc0b022c9366b7ec0964a368ded864549a95956fd7e4be36e6": {
+      "depth": 20,
+      "gates": {
+        "p": 14,
+        "cx": 12,
+        "h": 8,
+        "measure": 4,
+        "barrier": 1
+      },
+      "qubits": 4
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "dependency_versions": {
+    "python": "3.12.16",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-machine-learning": "0.9.1",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "runs": [
+    {
+      "dataset": "moons",
+      "seed": 42,
+      "model": "Projected SVM",
+      "hyperparameters": {
+        "C": 1.0,
+        "gamma": 0.16666666666666666
+      },
+      "train_samples": 90,
+      "test_samples": 30,
+      "features": 2,
+      "train_accuracy": 0.7111111111111111,
+      "test_accuracy": 0.5333333333333333,
+      "precision": 0.5555555555555556,
+      "recall": 0.3333333333333333,
+      "f1": 0.4166666666666667,
+      "confusion_matrix": [
+        [
+          11,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "feature_seconds": 0.01403845799904957,
+      "kernel_seconds": 0.0014891660011926433,
+      "classifier_fit_seconds": 0.00047008299952722155,
+      "test_feature_seconds": 0.004482958000153303,
+      "cross_kernel_seconds": 0.0001189579998026602,
+      "predict_seconds": 6.479199873865582e-05,
+      "training_seconds": 0.015997706999769434,
+      "inference_seconds": 0.004666707998694619,
+      "inference_seconds_per_sample": 0.00015555693328982064
+    },
+    {
+      "dataset": "circles",
+      "seed": 42,
+      "model": "Projected SVM",
+      "hyperparameters": {
+        "C": 1.0,
+        "gamma": 0.16666666666666666
+      },
+      "train_samples": 90,
+      "test_samples": 30,
+      "features": 2,
+      "train_accuracy": 0.7444444444444445,
+      "test_accuracy": 0.6333333333333333,
+      "precision": 0.625,
+      "recall": 0.6666666666666666,
+      "f1": 0.6451612903225806,
+      "confusion_matrix": [
+        [
+          9,
+          6
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "feature_seconds": 0.013554707998991944,
+      "kernel_seconds": 0.00020666599994001444,
+      "classifier_fit_seconds": 0.0003949999991164077,
+      "test_feature_seconds": 0.004730916998596513,
+      "cross_kernel_seconds": 0.00013787500029138755,
+      "predict_seconds": 5.687500015483238e-05,
+      "training_seconds": 0.014156373998048366,
+      "inference_seconds": 0.004925666999042733,
+      "inference_seconds_per_sample": 0.00016418889996809108
+    },
+    {
+      "dataset": "wine",
+      "seed": 42,
+      "model": "Projected SVM",
+      "hyperparameters": {
+        "C": 1.0,
+        "gamma": 0.08333333333333333
+      },
+      "train_samples": 97,
+      "test_samples": 33,
+      "features": 4,
+      "train_accuracy": 0.6288659793814433,
+      "test_accuracy": 0.6666666666666666,
+      "precision": 0.6296296296296297,
+      "recall": 0.9444444444444444,
+      "f1": 0.7555555555555555,
+      "confusion_matrix": [
+        [
+          5,
+          10
+        ],
+        [
+          1,
+          17
+        ]
+      ],
+      "feature_seconds": 0.031591250000928994,
+      "kernel_seconds": 0.00021754100089310668,
+      "classifier_fit_seconds": 0.00038166699960129336,
+      "test_feature_seconds": 0.010830208000697894,
+      "cross_kernel_seconds": 0.00014037499931873754,
+      "predict_seconds": 5.8000001445179805e-05,
+      "training_seconds": 0.032190458001423394,
+      "inference_seconds": 0.011028583001461811,
+      "inference_seconds_per_sample": 0.00033419948489278215
+    }
+  ]
+}

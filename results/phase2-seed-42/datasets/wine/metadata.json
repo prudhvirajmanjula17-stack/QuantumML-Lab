@@ -1,0 +1,50 @@
+{
+  "dataset": "wine",
+  "seed": 42,
+  "dataset_parameters": {
+    "loader": "load_wine",
+    "classes": [
+      0,
+      1
+    ],
+    "pca_components": 4
+  },
+  "raw_shape": [
+    130,
+    13
+  ],
+  "train_shape": [
+    97,
+    4
+  ],
+  "test_shape": [
+    33,
+    4
+  ],
+  "train_class_counts": {
+    "0": 44,
+    "1": 53
+  },
+  "test_class_counts": {
+    "0": 15,
+    "1": 18
+  },
+  "feature_range": [
+    0.0,
+    3.141592653589793
+  ],
+  "test_clipping": true,
+  "test_values_clipped": 2,
+  "split": "stratified 75/25",
+  "preprocessing": [
+    "StandardScaler",
+    "PCA(n_components=4, svd_solver=full)",
+    "MinMaxScaler(clip=True)"
+  ],
+  "pca_explained_variance_ratio": [
+    0.3605617066152721,
+    0.13721756278106528,
+    0.11618836961399275,
+    0.09390876027284953
+  ]
+}

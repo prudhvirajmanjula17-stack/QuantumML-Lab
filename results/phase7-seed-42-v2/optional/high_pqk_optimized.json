@@ -1,0 +1,65 @@
+{
+  "level": "high",
+  "family": "pqk",
+  "variant": "optimized",
+  "noise": {
+    "mode": "combined",
+    "cx": 0.03,
+    "readout": 0.05,
+    "shots": 2048,
+    "seed": 42,
+    "transpiler_seed": 42
+  },
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "balanced_accuracy": 1.0,
+    "prediction_disagreement": 0.0,
+    "ideal": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "balanced_accuracy": 1.0
+    },
+    "feature_mae": 0.09567480666626693,
+    "feature_rmse": 0.11379624002969806,
+    "kta": 0.036126993553072244,
+    "ideal_kta": 0.05525243752225263,
+    "effective_rank": 2.1720320436428224,
+    "gamma": 0.16666666666666666,
+    "train_feature_seconds": 0.13430816599975515,
+    "test_feature_seconds": 0.046694374999788124,
+    "train_kernel_seconds": 0.00015408400031446945,
+    "test_kernel_seconds": 9.241699990525376e-05,
+    "fit_seconds": 0.00028458300039346796,
+    "predict_seconds": 5.1125000027241185e-05,
+    "training_seconds": 0.13474683300046308,
+    "inference_seconds": 0.04683791699972062
+  },
+  "executed_circuits": 360,
+  "cached_circuits": 0,
+  "simulation_seconds": 0.17758066699934716
+}

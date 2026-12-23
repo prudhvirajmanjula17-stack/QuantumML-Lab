@@ -1,0 +1,56 @@
+{
+  "level": "high",
+  "family": "vqc",
+  "variant": "optimized",
+  "noise": {
+    "mode": "combined",
+    "cx": 0.03,
+    "readout": 0.05,
+    "shots": 2048,
+    "seed": 42,
+    "transpiler_seed": 42
+  },
+  "metrics": {
+    "accuracy": 0.7,
+    "precision": 0.6875,
+    "recall": 0.7333333333333333,
+    "f1": 0.7096774193548387,
+    "confusion_matrix": [
+      [
+        10,
+        5
+      ],
+      [
+        4,
+        11
+      ]
+    ],
+    "balanced_accuracy": 0.7,
+    "prediction_disagreement": 0.0,
+    "ideal": {
+      "accuracy": 0.7,
+      "precision": 0.6875,
+      "recall": 0.7333333333333333,
+      "f1": 0.7096774193548387,
+      "confusion_matrix": [
+        [
+          10,
+          5
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "balanced_accuracy": 0.7
+    },
+    "cross_entropy": 0.8779662586363077,
+    "ideal_cross_entropy": 0.8506590391545774,
+    "probability_mae": 0.05470067560243179,
+    "probability_rmse": 0.06626778609605666,
+    "inference_seconds": 0.015940499999487656
+  },
+  "executed_circuits": 30,
+  "cached_circuits": 0,
+  "simulation_seconds": 0.015409874999022577
+}

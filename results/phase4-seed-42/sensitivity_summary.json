@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "moons",
+    "n_runs": 4,
+    "seeds": [
+      42,
+      7,
+      19,
+      73
+    ],
+    "test_accuracy_mean": 0.6666666666666666,
+    "test_accuracy_std": 0.0,
+    "final_loss_mean": 0.7349163611143268,
+    "final_loss_std": 2.668658488383189e-10,
+    "std_ddof": 1
+  },
+  {
+    "dataset": "circles",
+    "n_runs": 4,
+    "seeds": [
+      42,
+      7,
+      19,
+      73
+    ],
+    "test_accuracy_mean": 0.8,
+    "test_accuracy_std": 0.0,
+    "final_loss_mean": 0.689080834761258,
+    "final_loss_std": 7.236115943509865e-10,
+    "std_ddof": 1
+  },
+  {
+    "dataset": "wine",
+    "n_runs": 4,
+    "seeds": [
+      42,
+      7,
+      19,
+      73
+    ],
+    "test_accuracy_mean": 0.6742424242424242,
+    "test_accuracy_std": 0.11439143083743564,
+    "final_loss_mean": 0.8517341739841171,
+    "final_loss_std": 0.006352333245893266,
+    "std_ddof": 1
+  }
+]
